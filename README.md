@@ -4237,7 +4237,7 @@ El Sprint Planning 3 define el compromiso final del equipo a partir del cierre d
 | Location | Reunión virtual síncrona vía Microsoft Teams |
 | Prepared By | Acosta Elera, Abraam Bernabe |
 | Attendees | Acosta Elera, Abraam Bernabe / Bustinza Muñoz, Sebastian Alonso / Mio Mejia, Andy Alejandro / Morales Yapuchura, Jefferson Bayron |
-| Sprint 2 Review Summary | Se completaron los flujos operativos centrales de Environmental Monitoring, Alerts y Logistics (38 Story Points) junto con la consulta de indicadores operativos (US-13, 5 Story Points) y el despliegue de la API RESTful `.NET 10.0` y `MySQL 8.4` en Microsoft Azure. Quedaron pendientes para el cierre final la ingesta automática de telemetría, la aplicación emuladora de sensores, la confirmación de entrega, el cierre de sesión, la adaptación completa a tableta y la Landing Page. |
+| Sprint 2 Review Summary | Se completaron los flujos operativos centrales de Environmental Monitoring, Alerts y Logistics (38 Story Points) junto con la consulta de indicadores operativos (US-13, 5 Story Points) y el despliegue de la API RESTful `.NET 10.0` y `MySQL 8.4` en Microsoft Azure. |
 | Sprint 2 Retrospective Summary | **Aciertos:** La separación por Bounded Contexts y el despliegue continuo en Azure permitieron validar endpoints reales sin bloquear el desarrollo móvil. **Oportunidades de mejora:** Consolidar las historias restantes de emulación (incluidas US-59 y US-60) en este último Sprint y priorizar las pruebas integradas Emuladora → Azure → App Principal antes de iniciar las entrevistas de validación con usuarios. |
 | Sprint 3 Goal | Ver el Sprint Goal detallado inmediatamente debajo de esta tabla. |
 | Sprint 3 Velocity | 35 Story Points |
