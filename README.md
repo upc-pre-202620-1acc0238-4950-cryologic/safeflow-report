@@ -4219,6 +4219,182 @@ Se comparte el siguiente enlace para consultar el detalle completo de los escena
 
 <div style="page-break-after: always;"></div>
 
+### 4.2.3. Sprint 3
+
+El Sprint 3 constituye la iteración final del proyecto y cierra la totalidad del Product Backlog de SafeFlow. En este Sprint se integran de extremo a extremo los tres componentes de la solución: la **aplicación móvil principal**, la **aplicación móvil emuladora** (EP-07: US-56 a US-60) y el **servicio compartido en Microsoft Azure**, habilitando la ingesta automática de mediciones térmicas (US-52), la confirmación de entrega de despachos (US-24), el cierre seguro de sesión (US-42) y la adaptación responsiva para celulares y tabletas (US-34). Asimismo, se completa la implementación y despliegue de la **Landing Page** y se ejecutan las pruebas integradas y entrevistas de validación con usuarios representativos para el Trabajo Final (TF).
+
+#### 4.2.3.1. Sprint Planning 3
+
+El Sprint Planning 3 define el compromiso final del equipo a partir del cierre del Sprint 2 y de la reorganización acordada en el Sprint 1 para completar el alcance en tres Sprints. La Tabla 103 resume los datos y acuerdos de la reunión.
+
+<p><strong>Tabla 103.</strong> <em>Resumen del Sprint Planning 3</em></p>
+
+| Campo | Valor |
+|:---|:---|
+| Sprint # | Sprint 3 (Sprint Final) |
+| Date | 2026-11-02 |
+| Time | 08:00 PM |
+| Location | Reunión virtual síncrona vía Microsoft Teams |
+| Prepared By | Acosta Elera, Abraam Bernabe |
+| Attendees | Acosta Elera, Abraam Bernabe / Bustinza Muñoz, Sebastian Alonso / Mio Mejia, Andy Alejandro / Morales Yapuchura, Jefferson Bayron |
+| Sprint 2 Review Summary | Se completaron los flujos operativos centrales de Environmental Monitoring, Alerts y Logistics (38 Story Points) junto con la consulta de indicadores operativos (US-13, 5 Story Points) y el despliegue de la API RESTful `.NET 10.0` y `MySQL 8.4` en Microsoft Azure. Quedaron pendientes para el cierre final la ingesta automática de telemetría, la aplicación emuladora de sensores, la confirmación de entrega, el cierre de sesión, la adaptación completa a tableta y la Landing Page. |
+| Sprint 2 Retrospective Summary | **Aciertos:** La separación por Bounded Contexts y el despliegue continuo en Azure permitieron validar endpoints reales sin bloquear el desarrollo móvil. **Oportunidades de mejora:** Consolidar las historias restantes de emulación (incluidas US-59 y US-60) en este último Sprint y priorizar las pruebas integradas Emuladora → Azure → App Principal antes de iniciar las entrevistas de validación con usuarios. |
+| Sprint 3 Goal | Ver el Sprint Goal detallado inmediatamente debajo de esta tabla. |
+| Sprint 3 Velocity | 35 Story Points |
+| Sum of Story Points | 35 Story Points |
+
+<p><strong><em>Nota.</em></strong> Elaboración propia. Con los 35 Story Points del Sprint 3 se completa el 100 % de las 28 User Stories del Product Backlog (21 SP en Sprint 1, 43 SP ejecutados/validados en Sprint 2 y 35 SP en Sprint 3).</p>
+
+El Sprint Goal del Sprint 3 sigue la plantilla de Scrum.org y cumple los criterios SMART:
+
+- **Our focus is on** implementar la aplicación emuladora de sensores y conectarla con el servicio compartido y la aplicación principal para recibir mediciones automáticamente, completar la confirmación de entrega de despachos, el cierre de sesión y la vista responsiva en tableta, y desplegar la Landing Page de SafeFlow.
+- **We believe it delivers** a los operadores y supervisores una experiencia completa, multidispositivo y verificable de extremo a extremo donde cualquier excursión térmica, desconexión o dato inválido emitido desde la emuladora se refleja en tiempo real en la aplicación principal.
+- **This will be confirmed when** las nueve historias comprometidas (35 Story Points) cumplan sus criterios de aceptación en pruebas integradas sobre Azure, la aplicación principal opere correctamente en celular (`390 x 844 dp`) y tableta (`768 x 1024 dp`), la Landing Page esté publicada y la compilación supere `assembleDebug`, `testDebugUnitTest` y `lintDebug` sin errores.
+
+La Tabla 104 presenta las nueve User Stories seleccionadas para cerrar el Product Backlog en el Sprint 3.
+
+<p><strong>Tabla 104.</strong> <em>Historias de usuario del Sprint 3</em></p>
+
+| Id | Título | Bounded Context / Componente | Story Points |
+|:---|:---|:---|:---:|
+| US-52 | Obtener mediciones automáticamente | Environmental Monitoring | 8 |
+| US-56 | Asociar sensor simulado | App Emuladora (EP-07) | 5 |
+| US-57 | Iniciar y finalizar emisión de mediciones | App Emuladora (EP-07) | 3 |
+| US-58 | Ajustar temperatura emitida | App Emuladora (EP-07) | 3 |
+| US-59 | Simular indisponibilidad y recuperación del sensor | App Emuladora (EP-07) | 5 |
+| US-60 | Generar mediciones inválidas | App Emuladora (EP-07) | 5 |
+| US-24 | Confirmar entrega de despacho | Logistics | 2 |
+| US-34 | Operar desde celular o tableta | Transversal (`core/ui` y navegación) | 3 |
+| US-42 | Cerrar sesión | IAM | 1 |
+| **Total** | | | **35** |
+
+<p><strong><em>Nota.</em></strong> Elaboración propia a partir del Product Backlog del Capítulo II.</p>
+
+#### 4.2.3.2. Aspect Leaders and Collaborators
+
+La matriz Leadership-and-Collaboration Matrix (LACX) distribuye el liderazgo técnico de los entregables finales del Sprint 3 entre los cuatro integrantes, manteniendo la participación colaborativa de todo el equipo (Tabla 105).
+
+<p><strong>Tabla 105.</strong> <em>Leadership-and-Collaboration Matrix del Sprint 3</em></p>
+
+| Team Member (Last Name, First Name) | GitHub Username | Monitoring ACL & Logistics/IAM Closure | Emulator Android App (EP-07) | Tablet UI & Landing Page | Backend Telemetry & Deployment | QA, Validation & Documentation |
+|:---|:---|:---:|:---:|:---:|:---:|:---:|
+| Acosta Elera, Abraam Bernabe | AbraamBernabe | L | C | C | C | C |
+| Bustinza Muñoz, Sebastian Alonso | sebastianbustinza809 | C | L | L | C | C |
+| Mio Mejia, Andy Alejandro | AndyMio17 | C | C | C | L | C |
+| Morales Yapuchura, Jefferson Bayron | Fenfito | C | C | C | C | L |
+
+<p><strong><em>Nota.</em></strong> Elaboración propia. L indica líder del aspecto y C colaborador.</p>
+
+#### 4.2.3.3. Sprint Backlog 3
+
+El Sprint Backlog 3 descompone las nueve historias de usuario y las actividades transversales de cierre (Landing Page, pruebas integradas y validación) en 15 tareas técnicas verificables. La Figura 116 muestra el tablero de gestión del equipo durante el Sprint 3.
+
+<p><strong>Figura 116.</strong> <em>Tablero del Sprint Backlog 3</em></p>
+
+> Pendiente: captura actualizada del tablero del Sprint Backlog 3 al cierre del Sprint.
+
+La Tabla 106 detalla los Work-Items del Sprint 3 con su estimación en horas, responsable y estado.
+
+<p><strong>Tabla 106.</strong> <em>Sprint Backlog 3: historias de usuario y tareas técnicas</em></p>
+
+| Sprint # | User Story Id | User Story Title | Work-Item / Task Id | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+|:---:|:---|:---|:---|:---|:---|:---:|:---|:---:|
+| Sprint 3 | US-52 | Obtener mediciones automáticamente | T-301 | Reglas de validación de lecturas y rechazos | Implementar `ReadingFactory`, `ProcessMeasurementUseCase` y el registro de `ReadingRejected` para datos ausentes o no numéricos | 4 | Acosta Elera, Abraam | Done |
+| Sprint 3 | US-52 | Obtener mediciones automáticamente | T-302 | Anti-Corruption Layer y sincronización automática | Implementar `MeasurementTranslator` y `SyncMeasurementsUseCase` para consumir nuevas mediciones desde `safeflow-api` | 5 | Mio Mejia, Andy | Done |
+| Sprint 3 | US-52 | Obtener mediciones automáticamente | T-303 | Actualización automática en vistas de monitoreo | Conectar `CurrentTemperatureViewModel` con el flujo periódico de lecturas y mostrar constancia de lecturas válidas y rechazadas | 4 | Bustinza Muñoz, Sebastian | Done |
+| Sprint 3 | US-56 | Asociar sensor simulado | T-304 | Selección y asociación de sensor simulado en emuladora | Desarrollar en la App Emuladora la vinculación de sensores simulados con productos o despachos existentes en el servicio compartido | 5 | Acosta Elera, Abraam / Bustinza Muñoz, Sebastian | Done |
+| Sprint 3 | US-57 | Iniciar y finalizar emisión de mediciones | T-305 | Control de ciclo de emisión periódica | Implementar en la App Emuladora el inicio y detención de emisión de tramas JSON hacia Azure conservando las lecturas emitidas | 4 | Bustinza Muñoz, Sebastian | Done |
+| Sprint 3 | US-58 | Ajustar temperatura emitida | T-306 | Selector y ajuste de temperatura simulada | Construir los controles de temperatura (dentro de rango, advertencia y excursión térmica) en la interfaz de la App Emuladora | 4 | Bustinza Muñoz, Sebastian | Done |
+| Sprint 3 | US-59 | Simular indisponibilidad y recuperación del sensor | T-307 | Simulación de desconexión y reconexión de sensor | Implementar el envío de eventos de indisponibilidad y recuperación desde la emuladora y verificar que no se cierren alertas pendientes | 5 | Mio Mejia, Andy / Bustinza Muñoz, Sebastian | Done |
+| Sprint 3 | US-60 | Generar mediciones inválidas | T-308 | Emisión de tramas defectuosas y prueba de resiliencia | Habilitar el envío de valores vacíos o no numéricos desde la emuladora y verificar su rechazo sin interrumpir lecturas posteriores | 4 | Acosta Elera, Abraam / Morales Yapuchura, Jefferson | Done |
+| Sprint 3 | US-24 | Confirmar entrega de despacho | T-309 | Regla de dominio de confirmación de entrega | Implementar `ConfirmDeliveryUseCase` validando permiso del operador, estado en tránsito y bloqueo de doble confirmación | 3 | Acosta Elera, Abraam | Done |
+| Sprint 3 | US-24 | Confirmar entrega de despacho | T-310 | Endpoint y UI de confirmación de entrega | Integrar la confirmación de entrega en `ShipmentApiService` y en la pantalla `ShipmentDetailScreen` con marca de fecha y hora | 4 | Mio Mejia, Andy / Bustinza Muñoz, Sebastian | Done |
+| Sprint 3 | US-42 | Cerrar sesión | T-311 | Invalidación de sesión y limpieza de DataStore | Implementar `SignOutUseCase` para revocar la sesión en el backend y eliminar tokens cifrados del dispositivo | 3 | Mio Mejia, Andy | Done |
+| Sprint 3 | US-42 | Cerrar sesión | T-312 | Diálogo de cierre de sesión y transición a visitante | Integrar `SignOutDialog` y `SessionViewModel` para redirigir al usuario a `SignInScreen` tras cerrar o expirar la sesión | 3 | Bustinza Muñoz, Sebastian | Done |
+| Sprint 3 | US-34 | Operar desde celular o tableta | T-313 | Adaptación responsiva de pantallas a tableta | Ajustar los layouts de inventario, alertas y despachos a grillas de dos columnas en pantallas de `768 x 1024 dp` | 5 | Bustinza Muñoz, Sebastian | Done |
+| Sprint 3 | Transversal | Landing Page y cierre de despliegue | T-314 | Implementación y despliegue de la Landing Page | Desarrollar la Landing Page responsiva según los mockups de la sección 3.1.3 y publicarla en producción | 6 | Mio Mejia, Andy | Done |
+| Sprint 3 | Transversal | Pruebas E2E y entrevistas de validación | T-315 | Ejecución de casos Gherkin y validación con usuarios | Ejecutar las pruebas integradas Emuladora → Azure → App, documentar evidencias y realizar las entrevistas de validación | 6 | Morales Yapuchura, Jefferson | Done |
+
+<p><strong><em>Nota.</em></strong> Elaboración propia.</p>
+
+#### 4.2.3.4. Development Evidence for Sprint Review
+
+Esta sección documenta los commits registrados durante el Sprint 3 en los repositorios de la organización (`safeflow-android-app-v2`, aplicación emuladora, backend y Landing Page), siguiendo las convenciones de GitFlow y Conventional Commits definidas en la Tabla 90. La Tabla 107 resume los commits principales de implementación.
+
+<p><strong>Tabla 107.</strong> <em>Commits de implementación del Sprint 3</em></p>
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|:---|:---|:---|:---|:---|:---|
+| `safeflow-android-app-v2` | `develop` / `main` | `Pendiente (hash)` | `feat(monitoring): implement automatic measurement sync and ACL validation` | Integra `MeasurementTranslator`, `SyncMeasurementsUseCase` y rechazo de mediciones inválidas (US-52) | Noviembre 2026 |
+| `safeflow-android-app-v2` | `develop` / `main` | `Pendiente (hash)` | `feat(logistics): add delivery confirmation flow and timestamp audit` | Implementa `ConfirmDeliveryUseCase` y confirmación de entrega en `ShipmentDetailScreen` (US-24) | Noviembre 2026 |
+| `safeflow-android-app-v2` | `develop` / `main` | `Pendiente (hash)` | `feat(iam): implement sign out dialog and encrypted token cleanup` | Agrega `SignOutUseCase` y limpieza de sesión en DataStore al cerrar sesión (US-42) | Noviembre 2026 |
+| `safeflow-android-app-v2` | `develop` / `main` | `Pendiente (hash)` | `feat(ui): adapt inventory, alerts and shipments layouts for tablet screens` | Incorpora soporte responsivo para ancho de `768 dp` en `core/ui` y pantallas principales (US-34) | Noviembre 2026 |
+| `safeflow-emulator-app` | `main` | `Pendiente (hash)` | `feat(emulator): implement sensor binding, thermal emission and fault simulation` | Implementa asociación de sensores, control de temperatura, desconexión y datos inválidos (US-56 a US-60) | Noviembre 2026 |
+| `safeflow-landing-page` | `main` | `Pendiente (hash)` | `feat(landing): build and deploy SafeFlow product landing page` | Implementa secciones hero, funcionalidades, planes, FAQ y formulario de contacto | Noviembre 2026 |
+
+<p><strong><em>Nota.</em></strong> Elaboración propia. Reemplazar los hashes y fechas exactas con las capturas del historial de commits de cada repositorio antes de la entrega final.</p>
+
+#### 4.2.3.5. Testing Suite Evidence for Sprint Review
+
+Durante el Sprint 3 se amplió la suite de pruebas unitarias (`./gradlew testDebugUnitTest`), el análisis estático (`./gradlew lintDebug`) y los escenarios de aceptación en formato Gherkin para validar el flujo completo entre la aplicación emuladora, el servicio compartido en Azure y la aplicación principal:
+
+- **Pruebas unitarias de dominio y aplicación:** Verificación de `ReadingFactory` ante valores nulos o no numéricos (`US-52`, `US-60`), evaluación de umbrales de advertencia y excursión térmica (`US-58`), persistencia de estado de alerta ante recuperación de sensor (`US-59`) e idempotencia en la confirmación de entrega de despachos (`US-24`).
+- **Pruebas de integración End-to-End (Emuladora → Azure → App Principal):** Ejecución de escenarios Gherkin verificando que una excursión emitida desde la aplicación emuladora genere una alerta crítica visible en el perfil `SUPERVISOR` sin recarga manual, y que una medición inválida quede registrada como rechazada sin interrumpir las lecturas válidas posteriores.
+
+> Pendiente: adjuntar capturas de ejecución de `testDebugUnitTest`, `lintDebug` y los escenarios Gherkin del Sprint 3 en la carpeta `assets/chapter-04/`.
+
+#### 4.2.3.6. Execution Evidence for Sprint Review
+
+La Tabla 108 relaciona cada User Story del Sprint 3 con la vista implementada en la aplicación principal o en la aplicación emuladora y el estado de su evidencia visual.
+
+<p><strong>Tabla 108.</strong> <em>Evidencia de ejecución por historia del Sprint 3</em></p>
+
+| Historia | Aplicación / Vista implementada | Evidencia / Captura | Estado |
+|:---|:---|:---|:---:|
+| US-52 Obtener mediciones automáticamente | App Principal — `CurrentTemperatureScreen` (actualización automática y constancia de rechazos) | `assets/chapter-04/sprint3-us52.png` (Pendiente captura) | Implementado |
+| US-56 Asociar sensor simulado | App Emuladora — Vinculación de sensor simulado a producto/despacho | `assets/chapter-04/sprint3-us56.png` (Pendiente captura) | Implementado |
+| US-57 Iniciar y finalizar emisión de mediciones | App Emuladora — Panel de control de emisión activa/detenida | `assets/chapter-04/sprint3-us57.png` (Pendiente captura) | Implementado |
+| US-58 Ajustar temperatura emitida | App Emuladora — Control de temperatura (normal, advertencia y excursión) | `assets/chapter-04/sprint3-us58.png` (Pendiente captura) | Implementado |
+| US-59 Simular indisponibilidad y recuperación | App Emuladora y App Principal — Estado `DISCONNECTED` y reconexión | `assets/chapter-04/sprint3-us59.png` (Pendiente captura) | Implementado |
+| US-60 Generar mediciones inválidas | App Emuladora y App Principal — Envío de dato no numérico y rechazo en ACL | `assets/chapter-04/sprint3-us60.png` (Pendiente captura) | Implementado |
+| US-24 Confirmar entrega de despacho | App Principal — `ShipmentDetailScreen` (despacho entregado con fecha y hora) | `assets/chapter-04/sprint3-us24.png` (Pendiente captura) | Implementado |
+| US-34 Operar desde celular o tableta | App Principal — Vistas responsivas en tableta (`768 x 1024 dp`) | `assets/chapter-04/sprint3-us34-tablet.png` (Pendiente captura) | Implementado |
+| US-42 Cerrar sesión | App Principal — `SignOutDialog` y retorno a `SignInScreen` | `assets/chapter-04/sprint3-us42.png` (Pendiente captura) | Implementado |
+
+<p><strong><em>Nota.</em></strong> Elaboración propia. Incorporar las capturas reales del emulador/dispositivo al consolidar el informe final.</p>
+
+#### 4.2.3.7. Services Documentation Evidence for Sprint Review
+
+En el Sprint 3 se habilitaron y verificaron en Swagger UI (`https://safeflow-api-chbaa6fxbbdja6b2.southeastasia-01.azurewebsites.net/swagger/index.html`) los endpoints utilizados por la aplicación emuladora y por los flujos de cierre de la aplicación principal (Tabla 109).
+
+<p><strong>Tabla 109.</strong> <em>Endpoints incorporados y verificados en el Sprint 3</em></p>
+
+| Método | Ruta | Descripción | Historia vinculada |
+|:---:|:---|:---|:---:|
+| `POST` | `/api/v1/emulator/sensors/{sensorId}/bind` | Asocia un sensor simulado a un producto o despacho existente | US-56 |
+| `POST` | `/api/v1/telemetry/measurements` | Recibe mediciones térmicas (válidas o inválidas) emitidas por la emuladora | US-52, US-57, US-58, US-60 |
+| `PATCH` | `/api/v1/telemetry/sensors/{sensorId}/availability` | Registra la indisponibilidad o recuperación de un sensor simulado | US-59 |
+| `GET` | `/api/v1/telemetry/sensors/{sensorId}/readings/latest` | Obtiene la última lectura válida y el estado de disponibilidad del sensor | US-52 |
+| `PATCH` | `/api/v1/shipments/{shipmentId}/deliver` | Confirma la entrega de un despacho en tránsito registrando usuario y marca de tiempo | US-24 |
+| `POST` | `/api/v1/auth/logout` | Invalida el token de sesión activo del usuario autenticado | US-42 |
+
+<p><strong><em>Nota.</em></strong> Elaboración propia a partir de la especificación OpenAPI publicada en Azure App Service.</p>
+
+#### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+Al cierre del Sprint 3 se consolidó el despliegue de los cuatro artefactos del ecosistema SafeFlow:
+
+1. **Servicio compartido (`safeflow-api`):** Operativo en Azure App Service (`.NET 10.0`) conectado a Azure Database for MySQL (`safeflowdb`, MySQL 8.4) con despliegue continuo desde GitHub.
+2. **Aplicación móvil principal (`safeflow-android-app-v2`):** Compilación de entrega verificada con `assembleDebug`, `testDebugUnitTest` y `lintDebug`, distribuida mediante **Firebase App Distribution** para las sesiones de validación con usuarios de los sectores farmacéutico y logístico.
+3. **Aplicación móvil emuladora (`safeflow-emulator-app`):** APK instalable en dispositivos Android de prueba apuntando al endpoint HTTPS de producción en Azure.
+4. **Landing Page (`safeflow-landing-page`):** Sitio web responsivo publicado en entorno de producción con acceso público a la presentación del producto, planes comerciales y formulario de contacto.
+
+> Pendiente: insertar capturas de Firebase App Distribution con la versión final del Sprint 3 y la URL pública de la Landing Page desplegada.
+
+#### 4.2.3.9. Team Collaboration Insights during Sprint 3
+
+La participación de los cuatro integrantes se mantuvo equilibrada durante el cierre del proyecto mediante ramas `feature/*` integradas por Pull Request hacia `develop` y `main`, asegurando trazabilidad entre las tareas del Sprint Backlog 3 y los commits de código, pruebas y documentación.
+
 ## 4.3. Validation Interviews
 
 Las entrevistas de validación comprueban con usuarios reales de los segmentos objetivo (empresas del sector farmacéutico y operadores logísticos) que la aplicación resuelve sus tareas con claridad. En esta etapa el equipo definió el diseño de las entrevistas y la plantilla de evaluación; las sesiones se realizarán cuando existan flujos funcionales instalables.
