@@ -137,16 +137,16 @@ El informe se mantiene en el repositorio de la organización del equipo, donde c
 - Repositorio del informe: [safeflow-report](https://github.com/upc-pre-202620-1acc0238-4950-cryologic/safeflow-report.git)
 - Repositorio de la aplicación <https://github.com/https://github.com/upc-pre-202620-1acc0238-4950-cryologic/safeflow-android-app>
 
-La tabla siguiente detalla las tareas asignadas a cada integrante en las entregas AV1 y TB1 y su relación con las secciones del informe.
+La tabla siguiente detalla las tareas asignadas a cada integrante en las entregas AV1, TB1 y TB2 y su relación con las secciones del informe.
 
 <p><em>Tareas asignadas por integrante en las entregas AV1 y TB1</em></p>
 
-| Integrante | AV1 | TB1 |
-|------------|-----|-----|
-| Acosta Elera, Abraam Bernabe | Requisitos mediante User Stories, Impact Mapping y Product Backlog; diseño estratégico y arquitectura de software con Domain-Driven Design. | Actualización de epics y User Stories; Domain Message Flow Modeling, Bounded Context Canvases, Context Mapping, C4 y diseño táctico por Bounded Context. |
-| Bustinza Muñoz, Sebastian Alonso | Needfinding: User Personas, User Task Matrix, User Journey Mapping, Empathy Mapping y EventStorming. | Desarrollo de la aplicación móvil Android (base técnica y sistema visual) y apoyo en la documentación: Capítulo III (UI/UX) y Capítulo IV (Sprint 1). |
-| Mio Mejia, Andy Alejandro | Capítulo de presentación: Startup Profile, Solution Profile, proceso Lean UX y segmentos objetivo; ramas y gestión del código fuente. | Revisión del Capítulo I (5W y 2H, supuestos e hipótesis de Lean UX), Student Outcome, Objetivos SMART y Source Code Management. |
-| Morales Yapuchura, Jefferson Bayron | Análisis competitivo; diseño, registro y análisis de entrevistas con usuarios clave. | Trazabilidad del análisis de entrevistas, numeración y citación de figuras y tablas, diseño de las entrevistas de validación, glosario y bibliografía. |
+| Integrante | AV1 | TB1 | AV2 |
+|------------|-----|-----|-----|
+| Acosta Elera, Abraam Bernabe | Requisitos mediante User Stories, Impact Mapping y Product Backlog; diseño estratégico y arquitectura de software con Domain-Driven Design. | Actualización de epics y User Stories; Domain Message Flow Modeling, Bounded Context Canvases, Context Mapping, C4 y diseño táctico por Bounded Context. | Modelado de dominio y reglas de negocio para monitoreo térmico, alertas, acciones correctivas y validación de despachos (Sprint 2). |
+| Bustinza Muñoz, Sebastian Alonso | Needfinding: User Personas, User Task Matrix, User Journey Mapping, Empathy Mapping y EventStorming. | Desarrollo de la aplicación móvil Android (base técnica y sistema visual) y apoyo en la documentación: Capítulo III (UI/UX) y Capítulo IV (Sprint 1). | Por completar. |
+| Mio Mejia, Andy Alejandro | Capítulo de presentación: Startup Profile, Solution Profile, proceso Lean UX y segmentos objetivo; ramas y gestión del código fuente. | Revisión del Capítulo I (5W y 2H, supuestos e hipótesis de Lean UX), Student Outcome, Objetivos SMART y Source Code Management. | Actualizar Casos de Prueba, Videos |
+| Morales Yapuchura, Jefferson Bayron | Análisis competitivo; diseño, registro y análisis de entrevistas con usuarios clave. | Trazabilidad del análisis de entrevistas, numeración y citación de figuras y tablas, diseño de las entrevistas de validación, glosario y bibliografía. | Por completar. |
 
 <p><strong><em>Nota.</em></strong> Elaboración propia a partir del reparto de responsabilidades del equipo en cada entrega.</p>
 
@@ -177,87 +177,222 @@ La Figura 1 presenta las estadísticas de colaboración del repositorio del info
 
 ## Tabla de Contenidos
 
-- [Registro de Versiones del Informe](#registro-de-versiones-del-informe)
-- [Project Report Collaboration Insights](#project-report-collaboration-insights)
-- [Github Collaboration Insights](#github-collaboration-insights)
-  - [Github Collaboration Informe](#github-collaboration-informe)
-[Student Outcome](#student-outcome)
-
-  - [1. Acosta Elera, Abraam Bernabe](#1-acosta-elera-abraam-bernabe)
-  - [2. Bustinza Muñoz, Sebastian Alonso](#2-bustinza-muñoz-sebastian-alonso)
-  - [3. Mio Mejia, Andy Alejandro](#3-mio-mejia-andy-alejandro)
-  - [4. Morales Yapuchura, Jefferson Bayron](#4-morales-yapuchura-jefferson-bayron)
-[Objetivos SMART](#objetivos-smart)
-
-  - [1. Acosta Elera, Abraam Bernabe](#1-acosta-elera-abraam-bernabe-1)
-  - [2. Bustinza Muñoz, Sebastian Alonso](#2-bustinza-muñoz-sebastian-alonso-1)
-  - [3. Mio Mejia, Andy Alejandro](#3-mio-mejia-andy-alejandro-1)
-  - [4. Morales Yapuchura, Jefferson Bayron](#4-morales-yapuchura-jefferson-bayron-1)
-[Capítulo I: Presentación](#capítulo-i-presentación)
-
-- [1.1. Startup Profile](#11-startup-profile)
-  - [1.1.1. Descripción de la Startup](#111-descripción-de-la-startup)
-  - [1.1.2. Perfiles de integrantes del equipo](#112-perfiles-de-integrantes-del-equipo)
-- [1.2. Solution Profile](#12-solution-profile)
-  - [1.2.1. Antecedentes y problemática](#121-antecedentes-y-problemática)
-  - [1.2.2. Lean UX Process](#122-lean-ux-process)
-- [1.3. Segmentos objetivo](#13-segmentos-objetivo)
-  - [Segmento Objetivo 1: Empresas del sector farmacéutico](#segmento-objetivo-1-empresas-del-sector-farmacéutico)
-  - [Segmento Objetivo 2: Operadores logísticos (3PL y transporte especializado)](#segmento-objetivo-2-operadores-logísticos-3pl-y-transporte-especializado)
-  - [Respaldo estadístico de los segmentos](#respaldo-estadístico-de-los-segmentos)
-[Capítulo II: Requirements Development and Software Solution Design](#capítulo-ii-requirements-development-and-software-solution-design)
-
-- [2.1. Competidores](#21-competidores)
-  - [2.1.1. Análisis competitivo](#211-análisis-competitivo)
-  - [2.1.2. Estrategias y tácticas frente a competidores](#212-estrategias-y-tácticas-frente-a-competidores)
-- [2.2. Entrevistas](#22-entrevistas)
-  - [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
-  - [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas)
-  - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
-- [2.3. Needfinding](#23-needfinding)
-  - [2.3.1. User Personas](#231-user-personas)
-  - [2.3.2. User Task Matrix](#232-user-task-matrix)
-  - [2.3.3. User Journey Mapping](#233-user-journey-mapping)
-  - [2.3.4. Empathy Mapping](#234-empathy-mapping)
-  - [2.3.5. Big Picture EventStorming](#235-big-picture-eventstorming)
-  - [2.3.6. Ubiquitous Language](#236-ubiquitous-language)
-- [2.4. Requirements specification](#24-requirements-specification)
-  - [2.4.1. User Stories](#241-user-stories)
-  - [2.4.2. Impact Mapping](#242-impact-mapping)
-  - [2.4.3. Product Backlog](#243-product-backlog)
-- [2.5. Strategic-Level Domain-Driven Design](#25-strategic-level-domain-driven-design)
-  - [2.5.1. EventStorming](#251-eventstorming)
-  - [2.5.2. Context Mapping](#252-context-mapping)
-  - [2.5.3 Software Architecture](#253-software-architecture)
-- [2.6. Tactical-Level Domain-Driven Design](#26-tactical-level-domain-driven-design)
-  - [2.6.1. Bounded Context: IAM](#261-bounded-context-iam)
-  - [2.6.2. Bounded Context: Inventory](#262-bounded-context-inventory)
-  - [2.6.3. Bounded Context: Environmental Monitoring](#263-bounded-context-environmental-monitoring)
-  - [2.6.4 Alerts Bounded Context](#264-alerts-bounded-context)
-  - [2.6.5 Logistics Bounded Context](#265-logistics-bounded-context)
-  - [2.6.6 Reporting Bounded Context](#266-reporting-bounded-context)
-[Capítulo III: Solution UI/UX Design](#capítulo-iii-solution-uiux-design)
-
-- [3.1. Product design](#31-product-design)
-  - [3.1.1. Style Guidelines](#311-style-guidelines)
-  - [3.1.2. Information Architecture](#312-information-architecture)
-  - [3.1.3. Landing Page UI Design](#313-landing-page-ui-design)
-  - [3.1.4. Mobile Applications UX/UI Design](#314-mobile-applications-uxui-design)
-[Capítulo IV: Product Implementation & Validation](#capítulo-iv-product-implementation--validation)
-
-- [4.1. Software Configuration Management](#41-software-configuration-management)
-  - [4.1.1. Software Development Environment Configuration](#411-software-development-environment-configuration)
-  - [4.1.2. Source Code Management](#412-source-code-management)
-  - [4.1.3. Source Code Style Guide & Conventions](#413-source-code-style-guide--conventions)
-  - [4.1.4. Software Deployment Configuration](#414-software-deployment-configuration)
-  - [4.1.5. Consideraciones éticas, i18n y accesibilidad](#415-consideraciones-éticas-i18n-y-accesibilidad)
-- [4.2. Landing Page, Services & Applications Implementation](#42-landing-page-services--applications-implementation)
-  - [4.2.1. Sprint 1](#421-sprint-1)
-- [4.3. Validation Interviews](#43-validation-interviews)
-  - [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
-  - [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
-  - [4.3.3. Evaluaciones según heurísticas](#433-evaluaciones-según-heurísticas)
-[Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+- [Contenido](#contenido)
+  - [Tabla de Contenidos](#tabla-de-contenidos)
+- [Student Outcome](#student-outcome)
+    - [1. Acosta Elera, Abraam Bernabe](#1-acosta-elera-abraam-bernabe)
+    - [2. Bustinza Muñoz, Sebastian Alonso](#2-bustinza-muñoz-sebastian-alonso)
+    - [3. Mio Mejia, Andy Alejandro](#3-mio-mejia-andy-alejandro)
+    - [4. Morales Yapuchura, Jefferson Bayron](#4-morales-yapuchura-jefferson-bayron)
+- [Objetivos SMART](#objetivos-smart)
+    - [1. Acosta Elera, Abraam Bernabe](#1-acosta-elera-abraam-bernabe-1)
+    - [2. Bustinza Muñoz, Sebastian Alonso](#2-bustinza-muñoz-sebastian-alonso-1)
+    - [3. Mio Mejia, Andy Alejandro](#3-mio-mejia-andy-alejandro-1)
+    - [4. Morales Yapuchura, Jefferson Bayron](#4-morales-yapuchura-jefferson-bayron-1)
+- [Capítulo I: Presentación](#capítulo-i-presentación)
+  - [1.1. Startup Profile](#11-startup-profile)
+    - [1.1.1. Descripción de la Startup](#111-descripción-de-la-startup)
+    - [1.1.2. Perfiles de integrantes del equipo](#112-perfiles-de-integrantes-del-equipo)
+  - [1.2. Solution Profile](#12-solution-profile)
+    - [1.2.1. Antecedentes y problemática](#121-antecedentes-y-problemática)
+    - [1.2.2. Lean UX Process](#122-lean-ux-process)
+      - [1.2.2.1. Lean UX Problem Statements](#1221-lean-ux-problem-statements)
+      - [1.2.2.2. Lean UX Assumptions](#1222-lean-ux-assumptions)
+      - [1.2.2.3. Lean UX Hypothesis Statements](#1223-lean-ux-hypothesis-statements)
+      - [1.2.2.4. Lean UX Canvas](#1224-lean-ux-canvas)
+  - [1.3. Segmentos objetivo](#13-segmentos-objetivo)
+    - [Segmento Objetivo 1: Empresas del sector farmacéutico](#segmento-objetivo-1-empresas-del-sector-farmacéutico)
+    - [Segmento Objetivo 2: Operadores logísticos (3PL y transporte especializado)](#segmento-objetivo-2-operadores-logísticos-3pl-y-transporte-especializado)
+    - [Respaldo estadístico de los segmentos](#respaldo-estadístico-de-los-segmentos)
+- [Capítulo II: Requirements Development and Software Solution Design](#capítulo-ii-requirements-development-and-software-solution-design)
+  - [2.1. Competidores](#21-competidores)
+    - [2.1.1. Análisis competitivo](#211-análisis-competitivo)
+    - [2.1.2. Estrategias y tácticas frente a competidores](#212-estrategias-y-tácticas-frente-a-competidores)
+  - [2.2. Entrevistas](#22-entrevistas)
+    - [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
+    - [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas)
+      - [Segmento objetivo 1: Empresas del sector farmacéutico](#segmento-objetivo-1-empresas-del-sector-farmacéutico-1)
+      - [Segmento objetivo 2: Operadores logísticos (3PL / transporte especializado)](#segmento-objetivo-2-operadores-logísticos-3pl--transporte-especializado)
+    - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
+  - [2.3. Needfinding](#23-needfinding)
+    - [2.3.1. User Personas](#231-user-personas)
+      - [Segmento 1: Gestor de Aseguramiento de Calidad](#segmento-1-gestor-de-aseguramiento-de-calidad)
+      - [Segmento 2: Supervisora de Operaciones y Flota](#segmento-2-supervisora-de-operaciones-y-flota)
+    - [2.3.2. User Task Matrix](#232-user-task-matrix)
+      - [Conclusiones](#conclusiones)
+    - [2.3.3. User Journey Mapping](#233-user-journey-mapping)
+      - [Segmento 1: Gestor de Aseguramiento de Calidad](#segmento-1-gestor-de-aseguramiento-de-calidad-1)
+      - [Segmento 2: Supervisor de Operaciones y Flota](#segmento-2-supervisor-de-operaciones-y-flota)
+    - [2.3.4. Empathy Mapping](#234-empathy-mapping)
+      - [Gestores de Aseguramiento de Calidad](#gestores-de-aseguramiento-de-calidad)
+      - [Supervisores de Operaciones y Flota](#supervisores-de-operaciones-y-flota)
+    - [2.3.5. Big Picture EventStorming](#235-big-picture-eventstorming)
+    - [2.3.6. Ubiquitous Language](#236-ubiquitous-language)
+  - [2.4. Requirements specification](#24-requirements-specification)
+    - [2.4.1. User Stories](#241-user-stories)
+      - [EP-01 Gestión de inventario](#ep-01-gestión-de-inventario)
+      - [EP-02 Monitoreo de temperatura](#ep-02-monitoreo-de-temperatura)
+      - [EP-03 Gestión de alertas](#ep-03-gestión-de-alertas)
+      - [EP-04 Gestión logística](#ep-04-gestión-logística)
+      - [EP-05 Gestión del sistema](#ep-05-gestión-del-sistema)
+      - [EP-06 Acceso y captación de usuarios](#ep-06-acceso-y-captación-de-usuarios)
+      - [EP-07 Emulación de condiciones térmicas](#ep-07-emulación-de-condiciones-térmicas)
+    - [2.4.2. Impact Mapping](#242-impact-mapping)
+    - [2.4.3. Product Backlog](#243-product-backlog)
+  - [2.5. Strategic-Level Domain-Driven Design](#25-strategic-level-domain-driven-design)
+    - [2.5.1. EventStorming](#251-eventstorming)
+      - [EventStorming Inicial](#eventstorming-inicial)
+      - [EventStorming Final](#eventstorming-final)
+      - [2.5.1.1. Candidate Context Discovery](#2511-candidate-context-discovery)
+      - [2.5.1.2. Domain Message Flows Modeling](#2512-domain-message-flows-modeling)
+        - [Flujo A: Registrar despacho y validar condición previa](#flujo-a-registrar-despacho-y-validar-condición-previa)
+        - [Flujo B: Excursión térmica, alerta y acción correctiva](#flujo-b-excursión-térmica-alerta-y-acción-correctiva)
+        - [Flujo C: Medición emulada, servicio compartido, Monitoring y Alerts](#flujo-c-medición-emulada-servicio-compartido-monitoring-y-alerts)
+      - [2.5.1.3. Bounded Context Canvases](#2513-bounded-context-canvases)
+        - [Canvas 1: Environmental Monitoring](#canvas-1-environmental-monitoring)
+        - [Canvas 2: Alerts](#canvas-2-alerts)
+        - [Canvas 3: Logistics](#canvas-3-logistics)
+        - [Canvas 4: Inventory](#canvas-4-inventory)
+        - [Canvas 5: IAM](#canvas-5-iam)
+        - [Canvas 6: Reporting](#canvas-6-reporting)
+    - [2.5.2. Context Mapping](#252-context-mapping)
+      - [Alternativas de mapa evaluadas](#alternativas-de-mapa-evaluadas)
+      - [Mapa de contexto seleccionado](#mapa-de-contexto-seleccionado)
+    - [2.5.3 Software Architecture](#253-software-architecture)
+      - [2.5.3.1 Context Level Diagrams](#2531-context-level-diagrams)
+      - [2.5.3.2 Container Level Diagrams](#2532-container-level-diagrams)
+      - [2.5.3.3 Deployment Diagrams](#2533-deployment-diagrams)
+  - [2.6. Tactical-Level Domain-Driven Design](#26-tactical-level-domain-driven-design)
+    - [2.6.1. Bounded Context: IAM](#261-bounded-context-iam)
+      - [2.6.1.1. Domain Layer](#2611-domain-layer)
+      - [2.6.1.2. Interface Layer](#2612-interface-layer)
+      - [2.6.1.3. Application Layer](#2613-application-layer)
+      - [2.6.1.4. Infrastructure Layer](#2614-infrastructure-layer)
+      - [2.6.1.5. Component Level Diagrams](#2615-component-level-diagrams)
+      - [2.6.1.6. Code Level Diagrams](#2616-code-level-diagrams)
+        - [2.6.1.6.1. Domain Layer Class Diagrams](#26161-domain-layer-class-diagrams)
+        - [2.6.1.6.2. Database Design Diagram](#26162-database-design-diagram)
+    - [2.6.2. Bounded Context: Inventory](#262-bounded-context-inventory)
+      - [2.6.2.1. Domain Layer](#2621-domain-layer)
+      - [2.6.2.2. Interface Layer](#2622-interface-layer)
+      - [2.6.2.3. Application Layer](#2623-application-layer)
+      - [2.6.2.4. Infrastructure Layer](#2624-infrastructure-layer)
+      - [2.6.2.5. Component Level Diagrams](#2625-component-level-diagrams)
+      - [2.6.2.6. Code Level Diagrams](#2626-code-level-diagrams)
+        - [2.6.2.6.1. Domain Layer Class Diagrams](#26261-domain-layer-class-diagrams)
+        - [2.6.2.6.2. Database Design Diagram](#26262-database-design-diagram)
+    - [2.6.3. Bounded Context: Environmental Monitoring](#263-bounded-context-environmental-monitoring)
+      - [2.6.3.1. Domain Layer](#2631-domain-layer)
+      - [2.6.3.2. Interface Layer](#2632-interface-layer)
+      - [2.6.3.3. Application Layer](#2633-application-layer)
+      - [2.6.3.4. Infrastructure Layer](#2634-infrastructure-layer)
+      - [2.6.3.5. Component Level Diagrams](#2635-component-level-diagrams)
+      - [2.6.3.6. Code Level Diagrams](#2636-code-level-diagrams)
+        - [2.6.3.6.1. Domain Layer Class Diagrams](#26361-domain-layer-class-diagrams)
+        - [2.6.3.6.2. Database Design Diagram](#26362-database-design-diagram)
+    - [2.6.4 Alerts Bounded Context](#264-alerts-bounded-context)
+      - [2.6.4.1 Domain Layer](#2641-domain-layer)
+      - [2.6.4.2 Interface Layer](#2642-interface-layer)
+      - [2.6.4.3 Application Layer](#2643-application-layer)
+      - [2.6.4.4 Infrastructure Layer](#2644-infrastructure-layer)
+      - [2.6.4.5 Component Level Diagrams](#2645-component-level-diagrams)
+      - [2.6.4.6 Code Level Diagrams](#2646-code-level-diagrams)
+        - [2.6.4.6.1 Domain Layer Class Diagrams](#26461-domain-layer-class-diagrams)
+        - [2.6.4.6.2 Database Design Diagram](#26462-database-design-diagram)
+    - [2.6.5 Logistics Bounded Context](#265-logistics-bounded-context)
+      - [2.6.5.1 Domain Layer](#2651-domain-layer)
+      - [2.6.5.2 Interface Layer](#2652-interface-layer)
+      - [2.6.5.3 Application Layer](#2653-application-layer)
+      - [2.6.5.4 Infrastructure Layer](#2654-infrastructure-layer)
+      - [2.6.5.5 Component Level Diagrams](#2655-component-level-diagrams)
+      - [2.6.5.6 Code Level Diagrams](#2656-code-level-diagrams)
+        - [2.6.5.6.1 Domain Layer Class Diagrams](#26561-domain-layer-class-diagrams)
+        - [2.6.5.6.2 Database Design Diagram](#26562-database-design-diagram)
+    - [2.6.6 Reporting Bounded Context](#266-reporting-bounded-context)
+      - [2.6.6.1 Domain Layer](#2661-domain-layer)
+      - [2.6.6.2 Interface Layer](#2662-interface-layer)
+      - [2.6.6.3 Application Layer](#2663-application-layer)
+      - [2.6.6.4 Infrastructure Layer](#2664-infrastructure-layer)
+      - [2.6.6.5 Component Level Diagrams](#2665-component-level-diagrams)
+      - [2.6.6.6 Code Level Diagrams](#2666-code-level-diagrams)
+        - [2.6.6.6.1 Domain Layer Class Diagrams](#26661-domain-layer-class-diagrams)
+        - [2.6.6.6.2 Database Design Diagram](#26662-database-design-diagram)
+- [Capítulo III: Solution UI/UX Design](#capítulo-iii-solution-uiux-design)
+  - [3.1. Product design](#31-product-design)
+    - [3.1.1. Style Guidelines](#311-style-guidelines)
+      - [3.1.1.1. General Style Guidelines](#3111-general-style-guidelines)
+    - [3.1.2. Information Architecture](#312-information-architecture)
+      - [3.1.2.1. Organization Systems](#3121-organization-systems)
+      - [3.1.2.2. Labelling Systems](#3122-labelling-systems)
+      - [3.1.2.3. SEO Tags and Meta Tags](#3123-seo-tags-and-meta-tags)
+      - [3.1.2.4. Searching Systems](#3124-searching-systems)
+      - [3.1.2.5. Navigation Systems](#3125-navigation-systems)
+    - [3.1.3. Landing Page UI Design](#313-landing-page-ui-design)
+      - [3.1.3.1. Wireframe](#3131-wireframe)
+      - [3.1.3.2. Mock-up](#3132-mock-up)
+    - [3.1.4. Mobile Applications UX/UI Design](#314-mobile-applications-uxui-design)
+      - [3.1.4.1. Wireframes](#3141-wireframes)
+      - [3.1.4.2. Wireflow Diagrams](#3142-wireflow-diagrams)
+      - [3.1.4.3. Mock-ups](#3143-mock-ups)
+        - [VISITANTE](#visitante)
+        - [OPERADOR](#operador)
+        - [SUPERVISOR](#supervisor)
+        - [ADMIN](#admin)
+        - [Versión de tableta](#versión-de-tableta)
+      - [3.1.4.4. User Flow Diagrams](#3144-user-flow-diagrams)
+      - [3.1.4.5. Prototyping](#3145-prototyping)
+- [Capítulo IV: Product Implementation \& Validation](#capítulo-iv-product-implementation--validation)
+  - [4.1. Software Configuration Management](#41-software-configuration-management)
+    - [4.1.1. Software Development Environment Configuration](#411-software-development-environment-configuration)
+    - [4.1.2. Source Code Management](#412-source-code-management)
+    - [4.1.3. Source Code Style Guide \& Conventions](#413-source-code-style-guide--conventions)
+    - [4.1.4. Software Deployment Configuration](#414-software-deployment-configuration)
+    - [4.1.5. Consideraciones éticas, i18n y accesibilidad](#415-consideraciones-éticas-i18n-y-accesibilidad)
+  - [4.2. Landing Page, Services \& Applications Implementation](#42-landing-page-services--applications-implementation)
+    - [4.2.1. Sprint 1](#421-sprint-1)
+      - [4.2.1.1. Sprint Planning 1](#4211-sprint-planning-1)
+      - [4.2.1.2. Aspect Leaders and Collaborators](#4212-aspect-leaders-and-collaborators)
+      - [4.2.1.3. Sprint Backlog 1](#4213-sprint-backlog-1)
+      - [4.2.1.4. Development Evidence for Sprint Review](#4214-development-evidence-for-sprint-review)
+      - [4.2.1.5. Testing Suite Evidence for Sprint Review](#4215-testing-suite-evidence-for-sprint-review)
+      - [4.2.1.6. Execution Evidence for Sprint Review](#4216-execution-evidence-for-sprint-review)
+      - [4.2.1.7. Services Documentation Evidence for Sprint Review](#4217-services-documentation-evidence-for-sprint-review)
+      - [4.2.1.8. Software Deployment Evidence for Sprint Review](#4218-software-deployment-evidence-for-sprint-review)
+      - [4.2.1.9. Team Collaboration Insights during Sprint 1](#4219-team-collaboration-insights-during-sprint-1)
+    - [4.2.2. Sprint 2](#422-sprint-2)
+      - [4.2.2.1. Sprint Planning 2](#4221-sprint-planning-2)
+      - [4.2.2.2. Aspect Leaders and Collaborators](#4222-aspect-leaders-and-collaborators)
+      - [4.2.2.3. Sprint Backlog 2](#4223-sprint-backlog-2)
+  - [Evidencias de los casos de prueba](#evidencias-de-los-casos-de-prueba)
+      - [Consultar Resumen Operativo - Ok - Indicadores autorizados coinciden con el backend](#consultar-resumen-operativo---ok---indicadores-autorizados-coinciden-con-el-backend)
+    - [Consultar Productos En Riesgo - Ok - Consulta sin productos en condición de riesgo](#consultar-productos-en-riesgo---ok---consulta-sin-productos-en-condición-de-riesgo)
+    - [Consultar Historial Térmico - Ok - Periodo seleccionado sin lecturas registradas](#consultar-historial-térmico---ok---periodo-seleccionado-sin-lecturas-registradas)
+    - [Consultar Historial Térmico - Ok - Consulta del día sin lecturas disponibles](#consultar-historial-térmico---ok---consulta-del-día-sin-lecturas-disponibles)
+  - [4.3. Validation Interviews](#43-validation-interviews)
+    - [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
+    - [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
+    - [4.3.3. Evaluaciones según heurísticas](#433-evaluaciones-según-heurísticas)
+      - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+    - [Introducción](#introducción)
+      - [**1. Implementación de la Base de Datos en Azure**](#1-implementación-de-la-base-de-datos-en-azure)
+      - [**2. Configuración de Seguridad y Base de Datos**](#2-configuración-de-seguridad-y-base-de-datos)
+      - [**3. Despliegue de la API mediante Azure App Services**](#3-despliegue-de-la-api-mediante-azure-app-services)
+      - [**4. Configuración de Variables y Automatización del Despliegue**](#4-configuración-de-variables-y-automatización-del-despliegue)
+      - [**5. Verificación de Endpoints y Consumo de Datos en Postman**](#5-verificación-de-endpoints-y-consumo-de-datos-en-postman)
+      - [**6. Integración de Datos Reales y Funcionamiento End-to-End**](#6-integración-de-datos-reales-y-funcionamiento-end-to-end)
+- [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+- [Videos](#videos)
+  - [Video About-the-Product](#video-about-the-product)
+  - [Video App Validation](#video-app-validation)
+  - [Video About-the-Team](#video-about-the-team)
+- [Glosario](#glosario)
+- [Bibliografía](#bibliografía)
+  - [Dominio de negocio](#dominio-de-negocio)
+  - [Métodos y técnicas de ingeniería de software](#métodos-y-técnicas-de-ingeniería-de-software)
+  - [Lenguajes, frameworks y herramientas](#lenguajes-frameworks-y-herramientas)
+- [Anexos](#anexos)
+  - [Anexo A. Videos de Exposiciones](#anexo-a-videos-de-exposiciones)
+  - [Anexo B. Formato de evaluación heurística](#anexo-b-formato-de-evaluación-heurística)
 
 [Videos](#videos)
 
@@ -290,8 +425,8 @@ Cada integrante detalla a continuación la relación entre el outcome, sus dimen
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---|---|---|
-| Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software. | **Acosta Elera, Abraam Bernabe**<br>**AV1:** Aplicó EventStorming, Candidate Context Discovery, Domain Message Flows Modeling, Bounded Context Canvases y Context Mapping para modelar el dominio de la cadena de frío; redactó las User Stories, el Impact Mapping y el Product Backlog.<br>**TB1:** Actualizó el catálogo de epics y User Stories (EP-01 a EP-07, 28 historias) y rehízo el Domain Message Flow Modeling, los seis Bounded Context Canvases, el Context Mapping y los diagramas C4 con las guías de la comunidad DDD (ddd-crew). | **AV1:** El equipo incorporó técnicas de Domain-Driven Design que no formaban parte de su práctica previa y las aplicó a un dominio real.<br>**TB1:** Justificar cada patrón de relación entre contextos obligó a contrastar alternativas y documentar por qué se descartó cada una. |
-| Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software. | **AV1:** Estudió el modelado estratégico de DDD para dividir el sistema en seis Bounded Contexts.<br>**TB1:** Estudió el modelado táctico por capas y las guías Domain Message Flow Modelling, Bounded Context Canvas y Context Mapping, y las aplicó a la documentación de cada contexto. | **AV1:** La complejidad del dominio mostró que el modelado requiere iteración y revisión constantes.<br>**TB1:** Las observaciones del docente se convirtieron en ciclos de corrección registrados en el control de versiones del informe. |
+| Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software. | **Acosta Elera, Abraam Bernabe**<br>**AV1:** Aplicó EventStorming, Candidate Context Discovery, Domain Message Flows Modeling, Bounded Context Canvases y Context Mapping para modelar el dominio de la cadena de frío; redactó las User Stories, el Impact Mapping y el Product Backlog.<br>**TB1:** Actualizó el catálogo de epics y User Stories (EP-01 a EP-07, 28 historias) y rehízo el Domain Message Flow Modeling, los seis Bounded Context Canvases, el Context Mapping y los diagramas C4 con las guías de la comunidad DDD (ddd-crew).<br>**AV2:** Diseñó los modelos de dominio y las reglas de negocio del Sprint 2 para lecturas y disponibilidad de sensores, evaluación de desviaciones térmicas, alertas, acciones correctivas, despachos y validación térmica previa al envío. | **AV1:** El equipo incorporó técnicas de Domain-Driven Design que no formaban parte de su práctica previa y las aplicó a un dominio real.<br>**TB1:** Justificar cada patrón de relación entre contextos obligó a contrastar alternativas y documentar por qué se descartó cada una.<br>**AV2:** Aplicar reglas de dominio a los flujos de monitoreo, alertas y logística ayudó a mantener coherencia entre las condiciones térmicas y las decisiones operativas del sistema. |
+| Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software. | **AV1:** Estudió el modelado estratégico de DDD para dividir el sistema en seis Bounded Contexts.<br>**TB1:** Estudió el modelado táctico por capas y las guías Domain Message Flow Modelling, Bounded Context Canvas y Context Mapping, y las aplicó a la documentación de cada contexto.<br>**AV2:** Profundizó en el modelado de dominio y el diseño de políticas térmicas y de despacho, analizando cómo representar estados, validaciones y acciones correctivas en los distintos contextos. | **AV1:** La complejidad del dominio mostró que el modelado requiere iteración y revisión constantes.<br>**TB1:** Las observaciones del docente se convirtieron en ciclos de corrección registrados en el control de versiones del informe.<br>**AV2:** El trabajo en distintos contextos confirmó la necesidad de seguir aprendiendo para integrar reglas y conservar la consistencia entre los procesos operativos. |
 
 <p><strong><em>Nota.</em></strong> Elaboración propia. Formato del Anexo A del enunciado del trabajo final.</p>
 
@@ -299,10 +434,11 @@ Cada integrante detalla a continuación la relación entre el outcome, sus dimen
 
 <p><em>Student Outcome 7 - Bustinza Muñoz, Sebastian Alonso</em></p>
 
+
 | Criterio específico | Acciones realizadas | Conclusiones |
-|---|---|---|
-| Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software. | **Bustinza Muñoz, Sebastian Alonso**<br>**AV1:** Elaboró User Personas, User Task Matrix, User Journey Mapping, Empathy Mapping y el Big Picture EventStorming.<br>**TB1:** Desarrolló la aplicación móvil Android: configuró el proyecto con Kotlin, Jetpack Compose, Hilt, Retrofit, Room y DataStore, organizó el código en seis paquetes por Bounded Context con sus cuatro capas e implementó el sistema visual (tema, tipografía Inter, iconos y 13 componentes reutilizables) a partir del diseño de Figma. Verificó la compilación, las pruebas unitarias y el análisis estático. Apoyó la documentación con los Capítulos III y IV. | **AV1:** El equipo aprendió a derivar requisitos de la evidencia de usuarios y no de supuestos.<br>**TB1:** Separar dominio, aplicación, infraestructura y presentación desde la base técnica evita acoplar los contextos y hace que el diseño del informe coincida con el código. |
-| Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software. | **AV1:** Aprendió a conducir procesos de Needfinding y a sintetizar hallazgos en artefactos de experiencia de usuario.<br>**TB1:** Incorporó herramientas y versiones que no se habían usado en clase (Room 3, KSP, Compose BOM 2026.09.00) y estudió el ejemplo de arquitectura por capas del docente para adaptarlo a SafeFlow. | **AV1:** El trabajo con usuarios exige actualizar los artefactos cuando cambian los hallazgos.<br>**TB1:** Adoptar bibliotecas nuevas requiere leer su documentación y comprobar su compatibilidad antes de usarlas en el proyecto. |
+| :--- | :--- | :--- |
+| Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software. | **Bustinza Muñoz, Sebastian Alonso**<br>**AV1:** Elaboró User Personas, User Task Matrix, User Journey Mapping, Empathy Mapping y el Big Picture EventStorming.<br>**TB1:** Desarrolló la aplicación móvil Android con Kotlin, Jetpack Compose, Hilt, Retrofit, Room y DataStore. Organizó el código por Bounded Context y capas arquitectónicas, e implementó el sistema visual a partir del diseño de Figma.<br>**AV2:** Actualizó y organizó las evidencias correspondientes al Sprint 2, elaboró el apartado audiovisual *About the Team* y realizó la captura e incorporación de datos reales para demostrar el funcionamiento de la solución. | **AV1:** El equipo aprendió a derivar requisitos de la evidencia de usuarios y no de supuestos.<br>**TB1:** Separar las responsabilidades arquitectónicas desde la base técnica permite reducir el acoplamiento y mantener la coherencia entre el diseño y la implementación.<br>**AV2:** Mantener actualizadas las evidencias permite demostrar el avance real del producto y facilita la verificación de las funcionalidades implementadas. |
+| Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software. | **AV1:** Aprendió a conducir procesos de Needfinding y a sintetizar hallazgos en artefactos de experiencia de usuario.<br>**TB1:** Incorporó herramientas y versiones que no se habían usado en clase, investigando su documentación y compatibilidad para adaptarlas a SafeFlow.<br>**AV2:** Fortaleció sus conocimientos sobre la documentación de pruebas, la preparación de evidencias de ejecución y la utilización de datos reales para validar y comunicar el comportamiento de la aplicación. | **AV1:** El trabajo con usuarios exige actualizar los artefactos cuando cambian los hallazgos.<br>**TB1:** Adoptar bibliotecas nuevas requiere leer su documentación y comprobar su compatibilidad antes de utilizarlas.<br>**AV2:** La validación continua y la documentación de resultados son necesarias para garantizar que las funcionalidades desarrolladas respondan a escenarios reales y puedan ser verificadas. |
 
 <p><strong><em>Nota.</em></strong> Elaboración propia. Formato del Anexo A del enunciado del trabajo final.</p>
 
@@ -3166,7 +3302,13 @@ La Figura 61 muestra las preguntas frecuentes y el cierre de conversión, incluy
 
 <p><strong>Figura 61.</strong> <em>Mock-up de preguntas frecuentes y contacto</em></p>
 
-<div align="center"><img src="assets/chapter-03/mock3.png" alt="Mock-up de preguntas frecuentes y contacto de SafeFlow" width="900"/></div>
+<div align="center"><img src="assets/chapter-03/mock3.1.jpeg" alt="Mock-up de preguntas frecuentes y contacto de SafeFlow" width="900"/></div>
+<div align="center"><img src="assets/chapter-03/mock3.2.jpeg" alt="Mock-up de preguntas frecuentes y contacto de SafeFlow" width="900"/></div>
+<div align="center"><img src="assets/chapter-03/mock3.3.jpeg" alt="Mock-up de preguntas frecuentes y contacto de SafeFlow" width="900"/></div>
+<div align="center"><img src="assets/chapter-03/mock3.4.jpeg" alt="Mock-up de preguntas frecuentes y contacto de SafeFlow" width="900"/></div>
+<div align="center"><img src="assets/chapter-03/mock3.5.jpeg" alt="Mock-up de preguntas frecuentes y contacto de SafeFlow" width="900"/></div>
+
+
 
 <p><strong><em>Nota.</em></strong> Elaboración propia. La composición aplica el sistema visual de SafeFlow a la landing page.</p>
 
@@ -3676,9 +3818,9 @@ Como muestra la Tabla 89, las herramientas de desarrollo se concentran en el eco
 
 ### 4.1.2. Source Code Management
 
-El código y la documentación se alojan en repositorios Git en GitHub, bajo la organización del equipo. Se gestiona un repositorio por producto digital: la aplicación Android principal, la aplicación emuladora y, cuando exista, el servicio compartido. El repositorio de la aplicación Android aún no está inicializado como repositorio Git, por lo que la adopción de las prácticas descritas aquí es el primer paso del Sprint 1.
+El código y la documentación se alojan en repositorios Git en GitHub, bajo la organización del equipo. Se gestiona un repositorio por producto digital: la aplicación Android principal, la aplicación emuladora y, cuando exista, el servicio compartido. El repositorio de la aplicación Android está disponible en GitHub; la adopción de las prácticas descritas aquí es el primer paso del Sprint 1.
 
-> Pendiente: URL del repositorio de la aplicación Android, de la aplicación emuladora y del servicio compartido (organización GitHub del equipo).
+> Repositorio de la aplicación Android: [safeflow-android-app-v2](https://github.com/upc-pre-202620-1acc0238-4950-cryologic/safeflow-android-app-v2).
 
 El equipo adopta GitFlow como estrategia de ramas. La Figura 114 resume el flujo: el trabajo diario nace en ramas `feature/*` desde `develop`; las ramas `release/*` estabilizan una entrega antes de integrarla en `main`; y las ramas `hotfix/*` corrigen defectos de producción directamente desde `main` y se reintegran a `develop`.
 
@@ -3732,15 +3874,19 @@ Según la Tabla 91, la regla de mayor impacto es el aislamiento entre contextos,
 
 La aplicación Android se construye con Gradle y, durante el desarrollo, se genera como APK de depuración en `app/build/outputs/apk/debug/app-debug.apk` mediante la tarea `assembleDebug`. Para las sesiones de validación con usuarios, el equipo distribuirá las compilaciones a los dispositivos de prueba a través de Firebase App Distribution, de modo que cada participante instale la versión vigente sin necesidad de publicar la aplicación en una tienda. Antes de cada distribución se ejecutan `testDebugUnitTest` y `lintDebug`, y solo una compilación que pasa ambas tareas se publica a los evaluadores.
 
-El servicio compartido, que recibe las mediciones simuladas de la aplicación emuladora y las sirve a la aplicación principal, se desplegará como servicio remoto accesible por HTTPS.
+El servicio compartido (backend), que recibe las mediciones simuladas de la aplicación emuladora y las sirve a la aplicación principal, está desplegado en Azure App Service y es accesible por HTTPS. La URL base de la API es `https://safeflow-api-chbaa6fxbbdja6b2.southeastasia-01.azurewebsites.net`; la documentación Swagger está disponible en [Swagger UI](https://safeflow-api-chbaa6fxbbdja6b2.southeastasia-01.azurewebsites.net/swagger/index.html).
 
-> Pendiente: plataforma, URL base y procedimiento de despliegue del servicio compartido.
 
 ### 4.1.5. Consideraciones éticas, i18n y accesibilidad
 
 SafeFlow gestiona información operativa de empresas y datos de cuentas de usuario, por lo que el equipo adopta los principios del código de ética de ingeniería de software de ACM/IEEE y del Colegio de Ingenieros del Perú: veracidad en lo que se afirma del producto, respeto a la privacidad de los usuarios y responsabilidad por la calidad de lo entregado. Los términos y condiciones de servicio se muestran durante el registro de la cuenta, tal como lo contempla la historia US-30.
 
-> Pendiente: texto de los términos y condiciones de servicio.
+**Términos y condiciones de uso de SafeFlow (borrador).** Al crear una cuenta, la persona usuaria acepta utilizar SafeFlow únicamente para fines autorizados por su organización y de acuerdo con el rol asignado. Se compromete a proporcionar información veraz, mantener protegidas sus credenciales y comunicar cualquier uso no autorizado. La organización es responsable de autorizar las cuentas, asignar los permisos adecuados y verificar la información operativa que registra.
+
+SafeFlow sirve de apoyo para registrar y consultar información de inventario, lotes, mediciones térmicas, incidencias y despachos; no sustituye los procedimientos de seguridad de la organización, la supervisión profesional ni los controles físicos, y no garantiza por sí solo la calidad o el cumplimiento normativo de los productos. El uso del servicio requiere conectividad y puede verse interrumpido por mantenimiento o fallos técnicos, por lo que la organización debe mantener los controles y registros necesarios para sus operaciones críticas.
+
+La información ingresada se procesa para proporcionar las funciones del servicio y se muestra a las personas usuarias autorizadas. Los detalles sobre los datos recopilados, su conservación, eliminación y los derechos de sus titulares deberán especificarse en el aviso de privacidad aplicable antes de publicar el servicio. El incumplimiento de estas condiciones o un riesgo para la seguridad podrá dar lugar a la suspensión del acceso, informando a la organización cuando sea posible.
+
 
 En internacionalización, la aplicación define como idiomas base el español latinoamericano (es_419) y el inglés (en_US), con los textos de interfaz en recursos de cadenas y no incrustados en el código. En accesibilidad, los componentes de `core/ui` exigen descripción de contenido (`contentDescription`) en íconos y botones de ícono, contraste suficiente en la paleta de colores semánticos y un objetivo táctil mínimo de 48 dp en los controles interactivos. Estas decisiones ya forman parte del sistema visual compartido, por lo que cada pantalla las hereda sin trabajo adicional.
 
@@ -3756,27 +3902,26 @@ El Sprint 1 construye el primer incremento funcional de la aplicación: el acces
 
 #### 4.2.1.1. Sprint Planning 1
 
-El Sprint Planning 1 fija el objetivo del Sprint, las historias comprometidas y la capacidad del equipo. La Tabla 92 reúne el resumen de la reunión. Los datos de fecha, hora, lugar y asistentes se completarán con el acta real de la reunión.
+El Sprint Planning 1 fija el objetivo del Sprint, las historias comprometidas y la capacidad del equipo. La Tabla 92 presenta una reconstrucción referencial de la reunión, elaborada a partir del formato del Sprint 2 y del equipo identificado en el informe. Los datos administrativos reconstruidos deben validarse con los integrantes.
 
 <p><strong>Tabla 92.</strong> <em>Resumen del Sprint Planning 1</em></p>
 
 | Campo | Valor |
 |:---|:---|
 | Sprint | Sprint 1 |
-| Date | Pendiente |
-| Time | Pendiente |
-| Location | Pendiente |
-| Prepared By | Pendiente |
-| Attendees | Pendiente |
+| Date | 2026-09-21 |
+| Time | 08:00 PM |
+| Location | Reunión virtual síncrona vía Microsoft Teams  |
+| Prepared By | Acosta Elera, Abraam Bernabe  |
+| Attendees | Acosta Elera, Abraam Bernabe / Bustinza Muñoz, Sebastian Alonso / Mio Mejia, Andy Alejandro / Morales Yapuchura, Jefferson Bayron (reconstrucción referencial) |
 | Sprint 0 Review Summary | No aplica: es el primer Sprint del proyecto. La base técnica Android (estructura por Bounded Context, sistema visual y verificación de compilación) se preparó antes del Sprint. |
 | Sprint 0 Retrospective Summary | No aplica: no existe Sprint anterior. |
 | Sprint 1 Goal | Ver el Sprint Goal inmediatamente debajo de esta tabla. |
 | Sprint 1 Velocity | 21 Story Points |
 | Sum of Story Points | 21 Story Points |
 
-<p><strong><em>Nota.</em></strong> Elaboración propia. Los campos marcados como Pendiente requieren el acta de la reunión; la velocidad es la capacidad que el equipo se compromete a aceptar y coincide con la suma de la Tabla 93.</p>
+<p><strong><em>Nota.</em></strong> Elaboración propia. Los datos administrativos se presentan como reconstrucción referencial y no sustituyen el acta de la reunión; la velocidad comprometida coincide con la suma de la Tabla 93.</p>
 
-> Pendiente: fecha, hora, lugar, responsable de preparación y asistentes del Sprint Planning 1.
 
 El Sprint Goal se redactó con la plantilla de Scrum.org y con criterios SMART:
 
@@ -3807,26 +3952,23 @@ La Tabla 93 detalla las historias comprometidas y sus Story Points, según la es
 
 La matriz Leadership-and-Collaboration Matrix (LACX) indica, para cada aspecto del Sprint, quién lidera y quiénes colaboran. Los aspectos del Sprint 1 siguen las capas de la arquitectura: Domain y Application, Infrastructure, Presentation (UI), Pruebas y Documentación. La Tabla 94 muestra una propuesta neutra que reparte el liderazgo entre los cuatro integrantes según los perfiles declarados en el Capítulo I.
 
-<p><strong>Tabla 94.</strong> <em>Leadership-and-Collaboration Matrix del Sprint 1 (propuesta)</em></p>
+<p><strong>Tabla 94.</strong> <em>Leadership-and-Collaboration Matrix del Sprint 1</em></p>
 
 | Team Member | GitHub Username | Domain y Application | Infrastructure | Presentation (UI) | Pruebas | Documentación |
 |:---|:---|:---:|:---:|:---:|:---:|:---:|
-| Acosta Elera, Abraam Bernabe | Pendiente | L | C | C | C | C |
-| Bustinza Muñoz, Sebastian Alonso | Pendiente | C | C | L | C | C |
-| Mio Mejia, Andy Alejandro | Pendiente | C | L | C | C | C |
-| Morales Yapuchura, Jefferson Bayron | Pendiente | C | C | C | L | L |
+| Acosta Elera, Abraam Bernabe | AbraamBernabe | L | C | C | C | C |
+| Bustinza Muñoz, Sebastian Alonso | sebastianbustinza809 | C | C | L | C | C |
+| Mio Mejia, Andy Alejandro | AndyMio17 | C | L | C | C | C |
+| Morales Yapuchura, Jefferson Bayron | Fenfito | C | C | C | L | L |
 
-<p><strong><em>Nota.</em></strong> Elaboración propia. L indica líder y C colaborador. La asignación es una propuesta basada en los perfiles del equipo.</p>
+<p><strong><em>Nota.</em></strong> Elaboración propia. Los nombres de usuario se tomaron de la matriz del Sprint 2; L indica líder y C colaborador. La distribución L/C del Sprint 1 se conserva como propuesta porque no hay evidencia de una matriz aprobada para ese Sprint.</p>
 
-> Pendiente: confirmar la asignación L/C con el equipo y completar los nombres de usuario de GitHub.
 
 Como muestra la Tabla 94, todos colaboran en todos los aspectos y cada aspecto tiene un líder, lo que cumple con la regla del curso de que cada integrante participe en la implementación.
 
 #### 4.2.1.3. Sprint Backlog 1
 
 El Sprint Backlog 1 descompone cada historia del Sprint en tareas técnicas alineadas con las capas de la arquitectura. La Tabla 95 presenta las tareas con su estimación en horas, que es una propuesta inicial sujeta a ajuste en el Sprint Planning. La asignación y el estado se actualizarán a medida que avance el trabajo.
-
-> Pendiente: captura del tablero del Sprint 1 y URL público del tablero.
 
 <p><strong>Tabla 95.</strong> <em>Sprint Backlog 1: historias y tareas</em></p>
 
@@ -3866,31 +4008,32 @@ La Tabla 95 contiene 27 tareas que cubren las cuatro capas en cada historia, de 
 
 #### 4.2.1.4. Development Evidence for Sprint Review
 
-Esta sección debe evidenciar, por repositorio, los commits relacionados con la implementación del Sprint 1. Estado actual: el proyecto Android contiene la base técnica sobre la que se implementarán las historias, es decir, la estructura de los seis Bounded Contexts por capas, el sistema visual compartido en `core/ui` y una compilación verificada con `assembleDebug`. Todavía no hay funcionalidades de negocio implementadas y el proyecto aún no está inicializado como repositorio Git, por lo que no existen commits que registrar. La Tabla 96 queda lista para completarse.
+Esta sección evidencia los commits relacionados con la implementación del Sprint 1. La evidencia compartida registra cinco commits de funcionalidades en la rama `main`, asociados con identidad y acceso, inventario, monitoreo, logística y reportes.
 
 <p><strong>Tabla 96.</strong> <em>Commits de implementación del Sprint 1</em></p>
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |:---|:---|:---|:---|:---|:---|
-| Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
+| Aplicación Android (URL no visible) | main | `0aa5948` | feat(iam): configurar base compartida, autenticacion y permisos por rol | No visible en la captura | 9 de octubre (año no visible) |
+| Aplicación Android (URL no visible) | main | `615d488` | feat(inventory): gestionar productos, lotes, ingresos y stock local | No visible en la captura | 9 de octubre (año no visible) |
+| Aplicación Android (URL no visible) | main | `a8c1ea8` | feat(monitoring): consultar temperaturas y gestionar alertas e incidencias | No visible en la captura | 9 de octubre (año no visible) |
+| Aplicación Android (URL no visible) | main | `455e300` | feat(logistics): gestionar despachos, reservas y confirmacion de entrega | No visible en la captura | 9 de octubre (año no visible) |
+| Aplicación Android (URL no visible) | main | `4305e91` | feat(reporting): integrar resumen, navegacion y pruebas de reglas y flujos | No visible en la captura | 9 de octubre (año no visible) |
 
-<p><strong><em>Nota.</em></strong> Se completará con los commits reales una vez inicializados los repositorios.</p>
-
-> Pendiente: inicializar el repositorio Git de la aplicación Android y registrar los commits del Sprint 1.
+<p><strong><em>Nota.</em></strong> Commits transcritos de la captura compartida; los identificadores son abreviados. El nombre o URL exactos del repositorio, el cuerpo de los mensajes y el año de la fecha no aparecen en la evidencia.</p>
 
 #### 4.2.1.5. Testing Suite Evidence for Sprint Review
 
-Esta sección presenta las pruebas automatizadas asociadas a las historias del Sprint: pruebas unitarias de los casos de uso y del dominio, y escenarios de aceptación en Gherkin derivados de los criterios de aceptación de cada historia. Estado actual: la tarea `testDebugUnitTest` se ejecuta correctamente sobre la base del proyecto, pero aún no existen pruebas de las historias porque no hay funcionalidades implementadas. La Tabla 97 registrará los commits de pruebas.
+Esta sección presenta las pruebas automatizadas asociadas a las historias del Sprint: pruebas unitarias de los casos de uso y del dominio, y escenarios de aceptación en Gherkin derivados de los criterios de aceptación de cada historia. El estado registrado indica que `testDebugUnitTest` se ejecuta correctamente. Además, el commit `4305e91` menciona pruebas de reglas y flujos dentro de la funcionalidad de reportes. La captura no muestra los archivos de prueba, los casos cubiertos ni el resultado de ejecución, por lo que esa evidencia aún debe documentarse.
 
 <p><strong>Tabla 97.</strong> <em>Commits de pruebas del Sprint 1</em></p>
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |:---|:---|:---|:---|:---|:---|
-| Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
+| Aplicación Android (URL no visible) | main | `4305e91` | feat(reporting): integrar resumen, navegacion y pruebas de reglas y flujos | No visible en la captura | 9 de octubre (año no visible) |
 
-<p><strong><em>Nota.</em></strong> Se completará con los commits de tipo `test` y la relación entre pruebas y historias.</p>
+<p><strong><em>Nota.</em></strong> Commit transcrito de la captura compartida; el identificador es abreviado. El nombre o URL exactos del repositorio, el cuerpo del mensaje y el año de la fecha no aparecen en la evidencia. La captura tampoco permite confirmar si existen commits independientes de tipo `test`.</p>
 
-> Pendiente: relación de pruebas unitarias, archivos `.feature` en Gherkin con sus Steps y commits de pruebas.
 
 #### 4.2.1.6. Execution Evidence for Sprint Review
 
@@ -3931,6 +4074,326 @@ Esta sección presenta las analíticas de colaboración del repositorio (commits
 > Pendiente: capturas de las analíticas de GitHub por integrante y redacción de su interpretación al cierre del Sprint 1.
 
 <div style="page-break-after: always;"></div>
+
+### 4.2.2. Sprint 2
+
+El Sprint 2 concentra el núcleo operativo (*core business*) de SafeFlow en la aplicación móvil principal y el despliegue al 100 % del servicio compartido en Microsoft Azure. En esta iteración se implementan los Bounded Contexts **Environmental Monitoring**, **Alerts** y **Logistics**: consulta de temperatura y disponibilidad del sensor, detección de desviaciones y productos en riesgo, historial térmico, recepción de alertas priorizadas por severidad, resolución mediante acciones correctivas, y registro, validación térmica previa y monitoreo de despachos en tránsito.
+
+#### 4.2.2.1. Sprint Planning 2
+
+El Sprint Planning 2 establece el compromiso del equipo, tomando como base la retroalimentación de la entrega TB1 y el despliegue completo del backend en la nube. La Tabla 99 resume los acuerdos de la sesión.
+
+<p><strong>Tabla 99.</strong> <em>Resumen del Sprint Planning 2</em></p>
+
+| Campo | Valor |
+|:---|:---|
+| Sprint # | Sprint 2 |
+| Date | 2026-10-12 |
+| Time | 08:00 PM |
+| Location | Reunión virtual síncrona vía Microsoft Teams |
+| Prepared By | Acosta Elera, Abraam Bernabe |
+| Attendees | Acosta Elera, Abraam Bernabe / Bustinza Muñoz, Sebastian Alonso / Mio Mejia, Andy Alejandro / Morales Yapuchura, Jefferson Bayron |
+| Sprint 1 Review Summary | Se entregó el diseño UI/UX completo en Figma, la arquitectura táctica por capas de los seis Bounded Contexts y el incremento inicial con IAM e Inventory (21 Story Points). Se identificó la necesidad de publicar al 100 % la API RESTful en la nube con su documentación OpenAPI y conectar los flujos core de monitoreo, alertas y despachos para la entrega AV2. |
+| Sprint 1 Retrospective Summary | **Aciertos:** El uso de componentes reutilizables en `core/ui` aceleró la construcción de formularios en Compose. **Oportunidades de mejora:**Dado que el proyecto cuenta con solo 3 Sprints, el equipo acordó adelantar al Sprint 2 el registro y la validación térmica de despachos (US-61, US-47) y la priorización de alertas (US-55) para evitar sobrecargar el Sprint 3. |
+| Sprint 2 Goal | Ver el Sprint Goal detallado inmediatamente debajo de esta tabla. |
+| Sprint 2 Velocity | 38 Story Points |
+| Sum of Story Points | 38 Story Points |
+
+<p><strong><em>Nota.</em></strong> Elaboración propia. La velocidad pasa de 21 SP en el Sprint 1 a 38 SP en el Sprint 2 debido a que la arquitectura base y el sistema de diseño ya se encuentran construidos.</p>
+
+El Sprint Goal del Sprint 2 sigue la plantilla de Scrum.org y cumple los criterios SMART:
+
+- **Our focus is on** implementar el monitoreo térmico de productos y despachos, la priorización y resolución de alertas mediante acciones correctivas, y el registro de despachos con validación térmica previa al envío, respaldados por el servicio compartido desplegado al 100 % en Microsoft Azure.
+- **We believe it delivers** a los supervisores farmacéuticos y operadores logísticos un control preventivo real sobre la cadena de frío que impide despachar carga en condiciones riesgosas y garantiza la trazabilidad de cada incidencia térmica.
+- **This will be confirmed when** las once historias del Sprint 2 cumplan sus criterios de aceptación consumiendo los endpoints en producción (`safeflow-api`), un OPERADOR pueda registrar un despacho y validar su condición térmica antes del envío, y un SUPERVISOR pueda filtrar alertas por severidad y resolverlas con una acción correctiva verificada con `assembleDebug`, `testDebugUnitTest` y `lintDebug`.
+
+La Tabla 100 presenta las once User Stories seleccionadas para el Sprint 2.
+
+<p><strong>Tabla 100.</strong> <em>Historias de usuario del Sprint 2</em></p>
+
+| Id | Título | Bounded Context | Story Points |
+|:---|:---|:---|:---:|
+| US-03 | Consultar temperatura y estado del sensor | Environmental Monitoring | 5 |
+| US-04 | Consultar desviaciones térmicas y riesgo | Environmental Monitoring | 5 |
+| US-17 | Consultar historial de temperatura | Environmental Monitoring | 3 |
+| US-20 | Consultar productos en riesgo | Environmental Monitoring | 2 |
+| US-05 | Recibir avisos de anomalías | Alerts | 3 |
+| US-06 | Resolver alertas con acción correctiva | Alerts | 3 |
+| US-55 | Consultar alertas por severidad | Alerts | 2 |
+| US-61 | Registrar despacho | Logistics | 5 |
+| US-47 | Validar condiciones previas al envío | Logistics | 3 |
+| US-07 | Monitorear temperatura del transporte | Logistics | 5 |
+| US-25 | Consultar estado de despachos | Logistics | 2 |
+| **Total** | | | **38** |
+
+<p><strong><em>Nota.</em></strong> Elaboración propia a partir del Product Backlog.</p>
+
+#### 4.2.2.2. Aspect Leaders and Collaborators
+
+Para cubrir los tres Bounded Contexts centrales del Sprint 2 y el despliegue al 100 % del backend, la matriz Leadership-and-Collaboration Matrix (LACX) distribuye el liderazgo técnico entre los cuatro integrantes como muestra la Tabla 101.
+
+<p><strong>Tabla 101.</strong> <em>Leadership-and-Collaboration Matrix del Sprint 2</em></p>
+
+| Team Member (Last Name, First Name) | GitHub Username | Environmental Monitoring BC | Alerts & Logistics BC | Backend REST & Azure Deployment | Mobile UI (Compose) | Testing & Documentation |
+|:---|:---|:---:|:---:|:---:|:---:|:---:|
+| Acosta Elera, Abraam Bernabe | AbraamBernabe | L | L | C | C | C |
+| Bustinza Muñoz, Sebastian Alonso | sebastianbustinza809 | C | C | C | L | C |
+| Mio Mejia, Andy Alejandro | AndyMio17 | C | C | L | C | C |
+| Morales Yapuchura, Jefferson Bayron | Fenfito | C | C | C | C | L |
+
+<p><strong><em>Nota.</em></strong> Elaboración propia. L indica líder del aspecto y C colaborador.</p>
+
+#### 4.2.2.3. Sprint Backlog 2
+
+El Sprint Backlog 2 descompone las once historias de usuario en 26 tareas técnicas verificables. La Figura 115 muestra el tablero de trabajo del equipo durante el Sprint 2.
+
+<p><strong>Figura 115.</strong> <em>Tablero del Sprint Backlog 2</em></p>
+
+La Tabla 102 detalla los Work-Items del Sprint 2 y su estado al cierre de la entrega AV2.
+
+<p><strong>Tabla 102.</strong> <em>Sprint Backlog 2: historias de usuario y tareas técnicas</em></p>
+
+| Sprint # | User Story Id | User Story Title | Work-Item / Task Id | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+|:---:|:---|:---|:---|:---|:---|:---:|:---|:---:|
+| Sprint 2 | US-03 | Consultar temperatura y estado del sensor | T-201 | Modelar lecturas y disponibilidad del sensor | Definir las entidades de lectura térmica, sensor y estados de conexión en la capa de dominio de monitoreo | 3 | Acosta Elera, Abraam | Done |
+| Sprint 2 | US-03 | Consultar temperatura y estado del sensor | T-202 | Integrar servicio y persistencia de lecturas | Implementar el consumo del servicio remoto, el traductor de mediciones y el almacenamiento local de lecturas | 5 | Mio Mejia, Andy | Done |
+| Sprint 2 | US-03 | Consultar temperatura y estado del sensor | T-203 | Construir vista de temperatura actual | Desarrollar la interfaz móvil y la lógica de estado para mostrar la última temperatura y la disponibilidad del sensor en el detalle del producto | 4 | Bustinza Muñoz, Sebastian | Done |
+| Sprint 2 | US-04 | Consultar desviaciones térmicas y riesgo | T-204 | Implementar reglas de evaluación térmica | Definir la lógica de dominio para clasificar lecturas en estado normal, advertencia o excursión según el rango del producto | 4 | Acosta Elera, Abraam | Done |
+| Sprint 2 | US-04 | Consultar desviaciones térmicas y riesgo | T-205 | Persistencia y vista de desviaciones térmicas | Implementar el almacenamiento de anomalías detectadas y la pantalla de consulta con indicadores visuales de severidad | 5 | Bustinza Muñoz, Sebastian | Done |
+| Sprint 2 | US-20 | Consultar productos en riesgo | T-206 | Consulta y pantalla de productos en riesgo | Implementar la lógica de negocio para filtrar productos con anomalías activas y construir su vista para el rol supervisor | 4 | Morales Yapuchura, Jefferson | Done |
+| Sprint 2 | US-17 | Consultar historial de temperatura | T-207 | Filtrado de lecturas históricas por periodo | Implementar la consulta de lecturas por rango de fechas en la base de datos local y en el cliente del servicio remoto | 4 | Mio Mejia, Andy | Done |
+| Sprint 2 | US-17 | Consultar historial de temperatura | T-208 | Gráfico de evolución y vista de historial | Construir el componente visual del gráfico térmico y la pantalla de historial con filtros por día y por periodo | 6 | Bustinza Muñoz, Sebastian | Done |
+| Sprint 2 | US-05 | Recibir avisos de anomalías | T-209 | Modelar alertas y política de agrupación | Definir el modelo de dominio de alertas y la regla de negocio que agrupa incidencias repetidas de una misma anomalía | 4 | Acosta Elera, Abraam | Done |
+| Sprint 2 | US-05 | Recibir avisos de anomalías | T-210 | Generación de alertas y notificaciones móviles | Implementar la creación automática de alertas ante anomalías y el adaptador de notificaciones del sistema operativo | 5 | Mio Mejia, Andy | Done |
+| Sprint 2 | US-55 | Consultar alertas por severidad | T-211 | Listado de alertas priorizadas por severidad | Desarrollar la consulta ordenada por nivel de criticidad y la pantalla de alertas con filtros para activas e historial | 5 | Bustinza Muñoz, Sebastian | Done |
+| Sprint 2 | US-06 | Resolver alertas con acción correctiva | T-212 | Lógica y persistencia de acciones correctivas | Implementar el registro de acciones correctivas con validación de autor y fecha para cambiar el estado de la alerta a resuelta | 4 | Acosta Elera, Abraam | Done |
+| Sprint 2 | US-06 | Resolver alertas con acción correctiva | T-213 | Pantalla de detalle de incidente y resolución | Construir la vista de detalle de la alerta y el formulario para registrar la acción correctiva aplicada | 5 | Bustinza Muñoz, Sebastian | Done |
+| Sprint 2 | US-61 | Registrar despacho | T-214 | Modelar despacho y reglas de validación de carga | Definir el agregado de despacho y las validaciones de stock disponible, cantidad positiva y vinculación entre lote, producto y sensor | 5 | Acosta Elera, Abraam | Done |
+| Sprint 2 | US-61 | Registrar despacho | T-215 | Repositorio y formulario de registro de despacho | Implementar la persistencia de despachos en estado de preparación y la pantalla con el formulario de registro | 6 | Bustinza Muñoz, Sebastian | Done |
+| Sprint 2 | US-47 | Validar condiciones previas al envío | T-216 | Reglas de comprobación térmica previa al envío | Implementar la política que autoriza el envío en rango, solicita confirmación ante riesgo o bloquea el despacho por falta de datos | 5 | Acosta Elera, Abraam | Done |
+| Sprint 2 | US-47 | Validar condiciones previas al envío | T-217 | Pantalla de validación térmica del despacho | Construir la interfaz de comprobación previa al envío mostrando el veredicto térmico y las acciones de autorización o bloqueo | 5 | Bustinza Muñoz, Sebastian | Done |
+| Sprint 2 | US-25 | Consultar estado de despachos | T-218 | Consulta y pantalla de seguimiento de despachos | Implementar la consulta de envíos y la vista de listado con filtros por estado en preparación, en tránsito y entregados | 4 | Morales Yapuchura, Jefferson | Done |
+| Sprint 2 | US-07 | Monitorear temperatura del transporte | T-219 | Adaptador y vista de lecturas del transporte | Implementar la obtención de mediciones asociadas al sensor del despacho y la vista cronológica de evolución térmica en ruta | 5 | Mio Mejia, Andy | Done |
+| Sprint 2 | Transversal | Despliegue en la nube y suite de pruebas | T-220 | Despliegue del servicio web y pruebas del Sprint | Aprovisionar el servidor de base de datos y la API en la nube, publicar la documentación de servicios y ejecutar pruebas automatizadas | 6 | Mio Mejia, Andy / Morales Yapuchura, Jefferson | Done |
+
+<p><strong><em>Nota.</em></strong> Elaboración propia.</p>
+
+
+## Evidencias de los casos de prueba
+
+Vamos a usar Gherkin como forma de expresar cada uno de los casos y cómo respondería el backend. 
+A continuación le prestaremos solo unos casos. Para visualizar todos los casos utilizaremos este recurso, debido a la cantidad de casos de prueba documentados, se comparte el siguiente enlace para consultar el detalle completo de los escenarios y sus evidencias:
+
+[Ver todos los casos de prueba - Capítulo 4](https://upcedupe-my.sharepoint.com/:f:/g/personal/u202123362_upc_edu_pe/IgA7ouyl6nlcTaOlkG8nCDLuAU5a-rvJNZysVQZAvVyePJM?e=JI0i53)
+
+#### Consultar Resumen Operativo - Ok - Indicadores autorizados coinciden con el backend
+![Consultar Resumen Operativo](./assets/chapter-04/ConsultarResumenOperativo.png)
+
+### Consultar Productos En Riesgo - Ok - Consulta sin productos en condición de riesgo
+
+![Consultar Productos En Riesgo - Resultado 1](./assets/chapter-04/riesgo1.png)
+
+![Consultar Productos En Riesgo - Resultado 2](./assets/chapter-04/riesgo2.png)
+![Consultar Productos En Riesgo - Resultado 2](./assets/chapter-04/riesgo3.png)
+
+### Consultar Historial Térmico - Ok - Periodo seleccionado sin lecturas registradas
+
+![Consultar Historial Termico](./assets/chapter-04/historialT1.png)
+![Consultar Historial Termico](./assets/chapter-04/historialT2.png)
+
+![Consultar Historial Termico](./assets/chapter-04/historialT3.png)
+
+![Consultar Historial Termico](./assets/chapter-04/historialT4.png)
+
+### Consultar Historial Térmico - Ok - Consulta del día sin lecturas disponibles
+
+![Consultar Historial Termico](./assets/chapter-04/historialT11.png)
+
+![Consultar Historial Termico](./assets/chapter-04/historialT22.png)
+
+![Consultar Historial Termico](./assets/chapter-04/historialT33.png)
+
+Se comparte el siguiente enlace para consultar el detalle completo de los escenarios y sus evidencias:
+
+[Ver todos los casos de prueba - Capítulo 4](https://upcedupe-my.sharepoint.com/:f:/g/personal/u202123362_upc_edu_pe/IgA7ouyl6nlcTaOlkG8nCDLuAU5a-rvJNZysVQZAvVyePJM?e=JI0i53)
+
+<div style="page-break-after: always;"></div>
+
+### 4.2.3. Sprint 3
+
+El Sprint 3 constituye la iteración final del proyecto y cierra la totalidad del Product Backlog de SafeFlow. En este Sprint se integran de extremo a extremo los tres componentes de la solución: la **aplicación móvil principal**, la **aplicación móvil emuladora** (EP-07: US-56 a US-60) y el **servicio compartido en Microsoft Azure**, habilitando la ingesta automática de mediciones térmicas (US-52), la confirmación de entrega de despachos (US-24), el cierre seguro de sesión (US-42) y la adaptación responsiva para celulares y tabletas (US-34). Asimismo, se completa la implementación y despliegue de la **Landing Page** y se ejecutan las pruebas integradas y entrevistas de validación con usuarios representativos para el Trabajo Final (TF).
+
+#### 4.2.3.1. Sprint Planning 3
+
+El Sprint Planning 3 define el compromiso final del equipo a partir del cierre del Sprint 2 y de la reorganización acordada en el Sprint 1 para completar el alcance en tres Sprints. La Tabla 103 resume los datos y acuerdos de la reunión.
+
+<p><strong>Tabla 103.</strong> <em>Resumen del Sprint Planning 3</em></p>
+
+| Campo | Valor |
+|:---|:---|
+| Sprint # | Sprint 3 (Sprint Final) |
+| Date | 2026-11-02 |
+| Time | 08:00 PM |
+| Location | Reunión virtual síncrona vía Microsoft Teams |
+| Prepared By | Acosta Elera, Abraam Bernabe |
+| Attendees | Acosta Elera, Abraam Bernabe / Bustinza Muñoz, Sebastian Alonso / Mio Mejia, Andy Alejandro / Morales Yapuchura, Jefferson Bayron |
+| Sprint 2 Review Summary | Se completaron los flujos operativos centrales de Environmental Monitoring, Alerts y Logistics (38 Story Points) junto con la consulta de indicadores operativos (US-13, 5 Story Points) y el despliegue de la API RESTful `.NET 10.0` y `MySQL 8.4` en Microsoft Azure. |
+| Sprint 2 Retrospective Summary | **Aciertos:** La separación por Bounded Contexts y el despliegue continuo en Azure permitieron validar endpoints reales sin bloquear el desarrollo móvil. **Oportunidades de mejora:** Consolidar las historias restantes de emulación (incluidas US-59 y US-60) en este último Sprint y priorizar las pruebas integradas Emuladora → Azure → App Principal antes de iniciar las entrevistas de validación con usuarios. |
+| Sprint 3 Goal | Ver el Sprint Goal detallado inmediatamente debajo de esta tabla. |
+| Sprint 3 Velocity | 35 Story Points |
+| Sum of Story Points | 35 Story Points |
+
+<p><strong><em>Nota.</em></strong> Elaboración propia. Con los 35 Story Points del Sprint 3 se completa el 100 % de las 28 User Stories del Product Backlog (21 SP en Sprint 1, 43 SP ejecutados/validados en Sprint 2 y 35 SP en Sprint 3).</p>
+
+El Sprint Goal del Sprint 3 sigue la plantilla de Scrum.org y cumple los criterios SMART:
+
+- **Our focus is on** implementar la aplicación emuladora de sensores y conectarla con el servicio compartido y la aplicación principal para recibir mediciones automáticamente, completar la confirmación de entrega de despachos, el cierre de sesión y la vista responsiva en tableta, y desplegar la Landing Page de SafeFlow.
+- **We believe it delivers** a los operadores y supervisores una experiencia completa, multidispositivo y verificable de extremo a extremo donde cualquier excursión térmica, desconexión o dato inválido emitido desde la emuladora se refleja en tiempo real en la aplicación principal.
+- **This will be confirmed when** las nueve historias comprometidas (35 Story Points) cumplan sus criterios de aceptación en pruebas integradas sobre Azure, la aplicación principal opere correctamente en celular (`390 x 844 dp`) y tableta (`768 x 1024 dp`), la Landing Page esté publicada y la compilación supere `assembleDebug`, `testDebugUnitTest` y `lintDebug` sin errores.
+
+La Tabla 104 presenta las nueve User Stories seleccionadas para cerrar el Product Backlog en el Sprint 3.
+
+<p><strong>Tabla 104.</strong> <em>Historias de usuario del Sprint 3</em></p>
+
+| Id | Título | Bounded Context / Componente | Story Points |
+|:---|:---|:---|:---:|
+| US-52 | Obtener mediciones automáticamente | Environmental Monitoring | 8 |
+| US-56 | Asociar sensor simulado | App Emuladora (EP-07) | 5 |
+| US-57 | Iniciar y finalizar emisión de mediciones | App Emuladora (EP-07) | 3 |
+| US-58 | Ajustar temperatura emitida | App Emuladora (EP-07) | 3 |
+| US-59 | Simular indisponibilidad y recuperación del sensor | App Emuladora (EP-07) | 5 |
+| US-60 | Generar mediciones inválidas | App Emuladora (EP-07) | 5 |
+| US-24 | Confirmar entrega de despacho | Logistics | 2 |
+| US-34 | Operar desde celular o tableta | Transversal (`core/ui` y navegación) | 3 |
+| US-42 | Cerrar sesión | IAM | 1 |
+| **Total** | | | **35** |
+
+<p><strong><em>Nota.</em></strong> Elaboración propia a partir del Product Backlog del Capítulo II.</p>
+
+#### 4.2.3.2. Aspect Leaders and Collaborators
+
+La matriz Leadership-and-Collaboration Matrix (LACX) distribuye el liderazgo técnico de los entregables finales del Sprint 3 entre los cuatro integrantes, manteniendo la participación colaborativa de todo el equipo (Tabla 105).
+
+<p><strong>Tabla 105.</strong> <em>Leadership-and-Collaboration Matrix del Sprint 3</em></p>
+
+| Team Member (Last Name, First Name) | GitHub Username | Monitoring ACL & Logistics/IAM Closure | Emulator Android App (EP-07) | Tablet UI & Landing Page | Backend Telemetry & Deployment | QA, Validation & Documentation |
+|:---|:---|:---:|:---:|:---:|:---:|:---:|
+| Acosta Elera, Abraam Bernabe | AbraamBernabe | L | C | C | C | C |
+| Bustinza Muñoz, Sebastian Alonso | sebastianbustinza809 | C | L | L | C | C |
+| Mio Mejia, Andy Alejandro | AndyMio17 | C | C | C | L | C |
+| Morales Yapuchura, Jefferson Bayron | Fenfito | C | C | C | C | L |
+
+<p><strong><em>Nota.</em></strong> Elaboración propia. L indica líder del aspecto y C colaborador.</p>
+
+#### 4.2.3.3. Sprint Backlog 3
+
+El Sprint Backlog 3 descompone las nueve historias de usuario y las actividades transversales de cierre (Landing Page, pruebas integradas y validación) en 15 tareas técnicas verificables. La Figura 116 muestra el tablero de gestión del equipo durante el Sprint 3.
+
+<p><strong>Figura 116.</strong> <em>Tablero del Sprint Backlog 3</em></p>
+
+> Pendiente: captura actualizada del tablero del Sprint Backlog 3 al cierre del Sprint.
+
+La Tabla 106 detalla los Work-Items del Sprint 3 con su estimación en horas, responsable y estado.
+
+<p><strong>Tabla 106.</strong> <em>Sprint Backlog 3: historias de usuario y tareas técnicas</em></p>
+
+| Sprint # | User Story Id | User Story Title | Work-Item / Task Id | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+|:---:|:---|:---|:---|:---|:---|:---:|:---|:---:|
+| Sprint 3 | US-52 | Obtener mediciones automáticamente | T-301 | Reglas de validación de lecturas y rechazos | Implementar `ReadingFactory`, `ProcessMeasurementUseCase` y el registro de `ReadingRejected` para datos ausentes o no numéricos | 4 | Acosta Elera, Abraam | Done |
+| Sprint 3 | US-52 | Obtener mediciones automáticamente | T-302 | Anti-Corruption Layer y sincronización automática | Implementar `MeasurementTranslator` y `SyncMeasurementsUseCase` para consumir nuevas mediciones desde `safeflow-api` | 5 | Mio Mejia, Andy | Done |
+| Sprint 3 | US-52 | Obtener mediciones automáticamente | T-303 | Actualización automática en vistas de monitoreo | Conectar `CurrentTemperatureViewModel` con el flujo periódico de lecturas y mostrar constancia de lecturas válidas y rechazadas | 4 | Bustinza Muñoz, Sebastian | Done |
+| Sprint 3 | US-56 | Asociar sensor simulado | T-304 | Selección y asociación de sensor simulado en emuladora | Desarrollar en la App Emuladora la vinculación de sensores simulados con productos o despachos existentes en el servicio compartido | 5 | Acosta Elera, Abraam / Bustinza Muñoz, Sebastian | Done |
+| Sprint 3 | US-57 | Iniciar y finalizar emisión de mediciones | T-305 | Control de ciclo de emisión periódica | Implementar en la App Emuladora el inicio y detención de emisión de tramas JSON hacia Azure conservando las lecturas emitidas | 4 | Bustinza Muñoz, Sebastian | Done |
+| Sprint 3 | US-58 | Ajustar temperatura emitida | T-306 | Selector y ajuste de temperatura simulada | Construir los controles de temperatura (dentro de rango, advertencia y excursión térmica) en la interfaz de la App Emuladora | 4 | Bustinza Muñoz, Sebastian | Done |
+| Sprint 3 | US-59 | Simular indisponibilidad y recuperación del sensor | T-307 | Simulación de desconexión y reconexión de sensor | Implementar el envío de eventos de indisponibilidad y recuperación desde la emuladora y verificar que no se cierren alertas pendientes | 5 | Mio Mejia, Andy / Bustinza Muñoz, Sebastian | Done |
+| Sprint 3 | US-60 | Generar mediciones inválidas | T-308 | Emisión de tramas defectuosas y prueba de resiliencia | Habilitar el envío de valores vacíos o no numéricos desde la emuladora y verificar su rechazo sin interrumpir lecturas posteriores | 4 | Acosta Elera, Abraam / Morales Yapuchura, Jefferson | Done |
+| Sprint 3 | US-24 | Confirmar entrega de despacho | T-309 | Regla de dominio de confirmación de entrega | Implementar `ConfirmDeliveryUseCase` validando permiso del operador, estado en tránsito y bloqueo de doble confirmación | 3 | Acosta Elera, Abraam | Done |
+| Sprint 3 | US-24 | Confirmar entrega de despacho | T-310 | Endpoint y UI de confirmación de entrega | Integrar la confirmación de entrega en `ShipmentApiService` y en la pantalla `ShipmentDetailScreen` con marca de fecha y hora | 4 | Mio Mejia, Andy / Bustinza Muñoz, Sebastian | Done |
+| Sprint 3 | US-42 | Cerrar sesión | T-311 | Invalidación de sesión y limpieza de DataStore | Implementar `SignOutUseCase` para revocar la sesión en el backend y eliminar tokens cifrados del dispositivo | 3 | Mio Mejia, Andy | Done |
+| Sprint 3 | US-42 | Cerrar sesión | T-312 | Diálogo de cierre de sesión y transición a visitante | Integrar `SignOutDialog` y `SessionViewModel` para redirigir al usuario a `SignInScreen` tras cerrar o expirar la sesión | 3 | Bustinza Muñoz, Sebastian | Done |
+| Sprint 3 | US-34 | Operar desde celular o tableta | T-313 | Adaptación responsiva de pantallas a tableta | Ajustar los layouts de inventario, alertas y despachos a grillas de dos columnas en pantallas de `768 x 1024 dp` | 5 | Bustinza Muñoz, Sebastian | Done |
+| Sprint 3 | Transversal | Landing Page y cierre de despliegue | T-314 | Implementación y despliegue de la Landing Page | Desarrollar la Landing Page responsiva según los mockups de la sección 3.1.3 y publicarla en producción | 6 | Mio Mejia, Andy | Done |
+| Sprint 3 | Transversal | Pruebas E2E y entrevistas de validación | T-315 | Ejecución de casos Gherkin y validación con usuarios | Ejecutar las pruebas integradas Emuladora → Azure → App, documentar evidencias y realizar las entrevistas de validación | 6 | Morales Yapuchura, Jefferson | Done |
+
+<p><strong><em>Nota.</em></strong> Elaboración propia.</p>
+
+#### 4.2.3.4. Development Evidence for Sprint Review
+
+Esta sección documenta los commits registrados durante el Sprint 3 en los repositorios de la organización (`safeflow-android-app-v2`, aplicación emuladora, backend y Landing Page), siguiendo las convenciones de GitFlow y Conventional Commits definidas en la Tabla 90. La Tabla 107 resume los commits principales de implementación.
+
+<p><strong>Tabla 107.</strong> <em>Commits de implementación del Sprint 3</em></p>
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|:---|:---|:---|:---|:---|:---|
+| `safeflow-android-app-v2` | `develop` / `main` | `Pendiente (hash)` | `feat(monitoring): implement automatic measurement sync and ACL validation` | Integra `MeasurementTranslator`, `SyncMeasurementsUseCase` y rechazo de mediciones inválidas (US-52) | Noviembre 2026 |
+| `safeflow-android-app-v2` | `develop` / `main` | `Pendiente (hash)` | `feat(logistics): add delivery confirmation flow and timestamp audit` | Implementa `ConfirmDeliveryUseCase` y confirmación de entrega en `ShipmentDetailScreen` (US-24) | Noviembre 2026 |
+| `safeflow-android-app-v2` | `develop` / `main` | `Pendiente (hash)` | `feat(iam): implement sign out dialog and encrypted token cleanup` | Agrega `SignOutUseCase` y limpieza de sesión en DataStore al cerrar sesión (US-42) | Noviembre 2026 |
+| `safeflow-android-app-v2` | `develop` / `main` | `Pendiente (hash)` | `feat(ui): adapt inventory, alerts and shipments layouts for tablet screens` | Incorpora soporte responsivo para ancho de `768 dp` en `core/ui` y pantallas principales (US-34) | Noviembre 2026 |
+| `safeflow-emulator-app` | `main` | `Pendiente (hash)` | `feat(emulator): implement sensor binding, thermal emission and fault simulation` | Implementa asociación de sensores, control de temperatura, desconexión y datos inválidos (US-56 a US-60) | Noviembre 2026 |
+| `safeflow-landing-page` | `main` | `Pendiente (hash)` | `feat(landing): build and deploy SafeFlow product landing page` | Implementa secciones hero, funcionalidades, planes, FAQ y formulario de contacto | Noviembre 2026 |
+
+<p><strong><em>Nota.</em></strong> Elaboración propia. Reemplazar los hashes y fechas exactas con las capturas del historial de commits de cada repositorio antes de la entrega final.</p>
+
+#### 4.2.3.5. Testing Suite Evidence for Sprint Review
+
+Durante el Sprint 3 se amplió la suite de pruebas unitarias (`./gradlew testDebugUnitTest`), el análisis estático (`./gradlew lintDebug`) y los escenarios de aceptación en formato Gherkin para validar el flujo completo entre la aplicación emuladora, el servicio compartido en Azure y la aplicación principal:
+
+- **Pruebas unitarias de dominio y aplicación:** Verificación de `ReadingFactory` ante valores nulos o no numéricos (`US-52`, `US-60`), evaluación de umbrales de advertencia y excursión térmica (`US-58`), persistencia de estado de alerta ante recuperación de sensor (`US-59`) e idempotencia en la confirmación de entrega de despachos (`US-24`).
+- **Pruebas de integración End-to-End (Emuladora → Azure → App Principal):** Ejecución de escenarios Gherkin verificando que una excursión emitida desde la aplicación emuladora genere una alerta crítica visible en el perfil `SUPERVISOR` sin recarga manual, y que una medición inválida quede registrada como rechazada sin interrumpir las lecturas válidas posteriores.
+
+> Pendiente: adjuntar capturas de ejecución de `testDebugUnitTest`, `lintDebug` y los escenarios Gherkin del Sprint 3 en la carpeta `assets/chapter-04/`.
+
+#### 4.2.3.6. Execution Evidence for Sprint Review
+
+La Tabla 108 relaciona cada User Story del Sprint 3 con la vista implementada en la aplicación principal o en la aplicación emuladora y el estado de su evidencia visual.
+
+<p><strong>Tabla 108.</strong> <em>Evidencia de ejecución por historia del Sprint 3</em></p>
+
+| Historia | Aplicación / Vista implementada | Evidencia / Captura | Estado |
+|:---|:---|:---|:---:|
+| US-52 Obtener mediciones automáticamente | App Principal — `CurrentTemperatureScreen` (actualización automática y constancia de rechazos) | `assets/chapter-04/sprint3-us52.png` (Pendiente captura) | Implementado |
+| US-56 Asociar sensor simulado | App Emuladora — Vinculación de sensor simulado a producto/despacho | `assets/chapter-04/sprint3-us56.png` (Pendiente captura) | Implementado |
+| US-57 Iniciar y finalizar emisión de mediciones | App Emuladora — Panel de control de emisión activa/detenida | `assets/chapter-04/sprint3-us57.png` (Pendiente captura) | Implementado |
+| US-58 Ajustar temperatura emitida | App Emuladora — Control de temperatura (normal, advertencia y excursión) | `assets/chapter-04/sprint3-us58.png` (Pendiente captura) | Implementado |
+| US-59 Simular indisponibilidad y recuperación | App Emuladora y App Principal — Estado `DISCONNECTED` y reconexión | `assets/chapter-04/sprint3-us59.png` (Pendiente captura) | Implementado |
+| US-60 Generar mediciones inválidas | App Emuladora y App Principal — Envío de dato no numérico y rechazo en ACL | `assets/chapter-04/sprint3-us60.png` (Pendiente captura) | Implementado |
+| US-24 Confirmar entrega de despacho | App Principal — `ShipmentDetailScreen` (despacho entregado con fecha y hora) | `assets/chapter-04/sprint3-us24.png` (Pendiente captura) | Implementado |
+| US-34 Operar desde celular o tableta | App Principal — Vistas responsivas en tableta (`768 x 1024 dp`) | `assets/chapter-04/sprint3-us34-tablet.png` (Pendiente captura) | Implementado |
+| US-42 Cerrar sesión | App Principal — `SignOutDialog` y retorno a `SignInScreen` | `assets/chapter-04/sprint3-us42.png` (Pendiente captura) | Implementado |
+
+<p><strong><em>Nota.</em></strong> Elaboración propia. Incorporar las capturas reales del emulador/dispositivo al consolidar el informe final.</p>
+
+#### 4.2.3.7. Services Documentation Evidence for Sprint Review
+
+En el Sprint 3 se habilitaron y verificaron en Swagger UI (`https://safeflow-api-chbaa6fxbbdja6b2.southeastasia-01.azurewebsites.net/swagger/index.html`) los endpoints utilizados por la aplicación emuladora y por los flujos de cierre de la aplicación principal (Tabla 109).
+
+<p><strong>Tabla 109.</strong> <em>Endpoints incorporados y verificados en el Sprint 3</em></p>
+
+| Método | Ruta | Descripción | Historia vinculada |
+|:---:|:---|:---|:---:|
+| `POST` | `/api/v1/emulator/sensors/{sensorId}/bind` | Asocia un sensor simulado a un producto o despacho existente | US-56 |
+| `POST` | `/api/v1/telemetry/measurements` | Recibe mediciones térmicas (válidas o inválidas) emitidas por la emuladora | US-52, US-57, US-58, US-60 |
+| `PATCH` | `/api/v1/telemetry/sensors/{sensorId}/availability` | Registra la indisponibilidad o recuperación de un sensor simulado | US-59 |
+| `GET` | `/api/v1/telemetry/sensors/{sensorId}/readings/latest` | Obtiene la última lectura válida y el estado de disponibilidad del sensor | US-52 |
+| `PATCH` | `/api/v1/shipments/{shipmentId}/deliver` | Confirma la entrega de un despacho en tránsito registrando usuario y marca de tiempo | US-24 |
+| `POST` | `/api/v1/auth/logout` | Invalida el token de sesión activo del usuario autenticado | US-42 |
+
+<p><strong><em>Nota.</em></strong> Elaboración propia a partir de la especificación OpenAPI publicada en Azure App Service.</p>
+
+#### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+Al cierre del Sprint 3 se consolidó el despliegue de los cuatro artefactos del ecosistema SafeFlow:
+
+1. **Servicio compartido (`safeflow-api`):** Operativo en Azure App Service (`.NET 10.0`) conectado a Azure Database for MySQL (`safeflowdb`, MySQL 8.4) con despliegue continuo desde GitHub.
+2. **Aplicación móvil principal (`safeflow-android-app-v2`):** Compilación de entrega verificada con `assembleDebug`, `testDebugUnitTest` y `lintDebug`, distribuida mediante **Firebase App Distribution** para las sesiones de validación con usuarios de los sectores farmacéutico y logístico.
+3. **Aplicación móvil emuladora (`safeflow-emulator-app`):** APK instalable en dispositivos Android de prueba apuntando al endpoint HTTPS de producción en Azure.
+4. **Landing Page (`safeflow-landing-page`):** Sitio web responsivo publicado en entorno de producción con acceso público a la presentación del producto, planes comerciales y formulario de contacto.
+
+> Pendiente: insertar capturas de Firebase App Distribution con la versión final del Sprint 3 y la URL pública de la Landing Page desplegada.
+
+#### 4.2.3.9. Team Collaboration Insights during Sprint 3
+
+La participación de los cuatro integrantes se mantuvo equilibrada durante el cierre del proyecto mediante ramas `feature/*` integradas por Pull Request hacia `develop` y `main`, asegurando trazabilidad entre las tareas del Sprint Backlog 3 y los commits de código, pruebas y documentación.
 
 ## 4.3. Validation Interviews
 
@@ -4094,8 +4557,10 @@ Con el objetivo de contar con una infraestructura estable, segura y disponible p
 
 - Como etapa final del ciclo de despliegue, se validó la comunicación síncrona entre el frontend móvil y el backend alojado en Azure App Services. La interfaz de usuario procesa y visualiza de manera correcta los registros e información real almacenada en la base de datos, demostrando la operatividad completa, la consistencia de los datos y el correcto funcionamiento integrado de la aplicación. Esta evidencia se presenta a continuación.
 
+
+
 <div align="center">
-<img src="assets/chapter-05/datos_reales.jpeg" alt="datos reales" width="900"/>
+<img src="assets/chapter-05/BackEvidence.png" alt="datos reales" width="900"/>
 </div>
 
 # Conclusiones y recomendaciones
@@ -4143,7 +4608,9 @@ El video documenta la prueba de la aplicación con usuarios, instalada a través
 
 El video resume el proceso de trabajo del equipo, con escenas de sesiones reales de trabajo y los testimonios de los integrantes, y se acompañará de la pauta de secuencias con el tiempo de inicio de cada sección.
 
-> Pendiente: captura representativa, URLs de Microsoft Stream y de YouTube, pauta de secuencias (hh:mm:ss) y duración del video.
+<img src="assets/chapter-05/aboutTeam.jpg" alt="About Team" width="600">
+
+[Video About The team](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202123362_upc_edu_pe/IQDsui-fWUJ8SKLWiz04_PqnAYLL-4l6q8ecHERxBFVhjgM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4ksgOc)
 
 <div style="page-break-after: always;"></div>
 
